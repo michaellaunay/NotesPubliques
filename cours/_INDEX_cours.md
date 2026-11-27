@@ -14,7 +14,7 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-08-16
-date_modification: 2026-11-20
+date_modification: 2026-11-27
 confidentialite: publique
 publication:
   - notes-publiques
@@ -104,6 +104,7 @@ Index régénéré par `make index` — ne pas éditer à la main. Vue graphique
 - [[Open Spec]] — Cours sur OpenSpec et le développement piloté par les spécifications : limites du développement piloté par prompts, principes du Spec-Driven Development et mise en œuvre avec un agent IA.
 - [[Outils de modélisation textuels]] — Cours de choix et d'utilisation des outils de modélisation textuelle : Mermaid, PlantUML, D2, Graphviz, Structurizr, Kroki, DBML, WaveDrom, BPMN Sketch Miner, State Machine Cat, Svgbob, Pikchr et Penrose, avec workflows Git/CI et critères de reproductibilité.
 - [[Principes SOLID en COO]] — Cours complet sur les cinq principes SOLID de conception logicielle : SRP, OCP, LSP, ISP et DIP, avec exemples Python, implications architecturales, relations avec les design patterns, les tests, l'injection de dépendances et les erreurs d'interprétation courantes.
+- [[Projet de modélisation UML]] — Guide du projet de modélisation UML de l'UE CLA (master informatique de Lille, Cédric Dumoulin) : ce qui est attendu à chaque itération, comment ranger le dépôt selon le formalisme du Projet Encadré, et le chemin du cahier des charges aux diagrammes (glossaire, cas d'utilisation, scénarios, DSS, QQOQCP et CRUD, classes, états, activités, écrans), illustré sur Kunereti.
 - [[Projet Encadré]] — Sujet de projet encadré : conception et architecture d'une bibliothèque numérique décentralisée, réalisée en binômes hétérogènes avec évaluation croisée entre équipes.
 - [[TOGAF]] — Cours complet sur le TOGAF Standard, 10th Edition : architecture d’entreprise, ADM, gestion des exigences, contenu et repository d’architecture, gouvernance, capacités métier, roadmaps, pratiques Agile/produit/cloud, ArchiMate et certifications.
 - [[UML Ecore EMF Plantuml QVT Mermaid PyEcore]] — Cours d'ingénierie dirigée par les modèles (2026) : UML 2.5.1 et SysML v2, MDA et les quatre niveaux MOF, Ecore et EMF, transformations de modèles (QVT, ATL, Acceleo), grammaires et langages dédiés (BNF, EBNF, PEG, Xtext, Langium, textX), sémantiques formelles, pratique complète avec pyecore et pyecoregen (métamodèle, instances, XMI, export PlantUML, génération de code), diagrammes textuels PlantUML et Mermaid ; tous les exemples ont été exécutés.
