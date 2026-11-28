@@ -14,7 +14,7 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-08-16
-date_modification: 2026-11-20
+date_modification: 2026-11-27
 confidentialite: publique
 publication:
   - notes-publiques
@@ -165,6 +165,8 @@ Open Spec
 Outils de modélisation textuels
 
 Principes SOLID en COO
+
+Projet de modélisation UML
 
 Projet Encadré
 
@@ -5069,10 +5071,77 @@ Getting things done
    "baseline": 11
   },
   {
-   "id": "234f51c9bae4563f",
+   "id": "01b692680b1b00af",
    "type": "rectangle",
    "x": 354.0,
    "y": 1280.0,
+   "width": 216.0,
+   "height": 42,
+   "angle": 0,
+   "strokeColor": "#0c8599",
+   "backgroundColor": "#f8f9fa",
+   "fillStyle": "solid",
+   "strokeWidth": 1,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": {
+    "type": 3
+   },
+   "seed": 1,
+   "version": 1,
+   "versionNonce": 1,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1,
+   "link": "[[Projet de modélisation UML]]",
+   "locked": false
+  },
+  {
+   "id": "3fe84b935ecd450a",
+   "type": "text",
+   "x": 354.0,
+   "y": 1291.0,
+   "width": 216.0,
+   "height": 16.25,
+   "angle": 0,
+   "strokeColor": "#1e1e1e",
+   "backgroundColor": "transparent",
+   "fillStyle": "solid",
+   "strokeWidth": 2,
+   "strokeStyle": "solid",
+   "roughness": 1,
+   "opacity": 100,
+   "groupIds": [],
+   "frameId": null,
+   "roundness": null,
+   "seed": 1,
+   "version": 1,
+   "versionNonce": 1,
+   "isDeleted": false,
+   "boundElements": [],
+   "updated": 1,
+   "link": null,
+   "locked": false,
+   "text": "Projet de modélisation UML",
+   "rawText": "Projet de modélisation UML",
+   "originalText": "Projet de modélisation UML",
+   "fontSize": 13,
+   "fontFamily": 2,
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "01b692680b1b00af",
+   "lineHeight": 1.25,
+   "autoResize": false,
+   "baseline": 11
+  },
+  {
+   "id": "234f51c9bae4563f",
+   "type": "rectangle",
+   "x": 354.0,
+   "y": 1332.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -5101,7 +5170,7 @@ Getting things done
    "id": "377588eeab10e5fc",
    "type": "text",
    "x": 354.0,
-   "y": 1291.0,
+   "y": 1343.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -5139,7 +5208,7 @@ Getting things done
    "id": "c8f3ed0a0270fba2",
    "type": "rectangle",
    "x": 354.0,
-   "y": 1332.0,
+   "y": 1384.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -5168,7 +5237,7 @@ Getting things done
    "id": "7bbd7f97d14b6050",
    "type": "text",
    "x": 354.0,
-   "y": 1343.0,
+   "y": 1395.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -5206,7 +5275,7 @@ Getting things done
    "id": "d972aac13a2f3a1c",
    "type": "rectangle",
    "x": 354.0,
-   "y": 1384.0,
+   "y": 1436.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -5235,7 +5304,7 @@ Getting things done
    "id": "4f2735926c54230e",
    "type": "text",
    "x": 354.0,
-   "y": 1395.0,
+   "y": 1447.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -6678,7 +6747,7 @@ Getting things done
    "id": "cda41c0fb3b77064",
    "type": "rectangle",
    "x": 330.0,
-   "y": 1496.0,
+   "y": 1548.0,
    "width": 240.0,
    "height": 64.0,
    "angle": 0,
@@ -6707,7 +6776,7 @@ Getting things done
    "id": "6076d9c73945597b",
    "type": "text",
    "x": 330.0,
-   "y": 1518.0,
+   "y": 1570.0,
    "width": 240.0,
    "height": 20.0,
    "angle": 0,
@@ -6747,7 +6816,7 @@ Getting things done
    "x": 615.0,
    "y": -96.0,
    "width": -165.0,
-   "height": 1592.0,
+   "height": 1644.0,
    "angle": 0,
    "strokeColor": "#2f9e44",
    "backgroundColor": "transparent",
@@ -6776,7 +6845,7 @@ Getting things done
     ],
     [
      -165.0,
-     1592.0
+     1644.0
     ]
    ],
    "endArrowhead": "arrow",
@@ -6789,7 +6858,7 @@ Getting things done
    "id": "2d1a00a05a27f291",
    "type": "rectangle",
    "x": 354.0,
-   "y": 1586.0,
+   "y": 1638.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -6818,7 +6887,7 @@ Getting things done
    "id": "99ca4310a8b896fe",
    "type": "text",
    "x": 354.0,
-   "y": 1597.0,
+   "y": 1649.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -6856,7 +6925,7 @@ Getting things done
    "id": "7e0a352e5e69c64d",
    "type": "rectangle",
    "x": 354.0,
-   "y": 1638.0,
+   "y": 1690.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -6885,7 +6954,7 @@ Getting things done
    "id": "ad3d646154329a7f",
    "type": "text",
    "x": 354.0,
-   "y": 1649.0,
+   "y": 1701.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -7591,7 +7660,7 @@ Getting things done
    "id": "d541a1517114ac43",
    "type": "rectangle",
    "x": 330.0,
-   "y": 1750.0,
+   "y": 1802.0,
    "width": 240.0,
    "height": 64.0,
    "angle": 0,
@@ -7620,7 +7689,7 @@ Getting things done
    "id": "976db78a9ac57f1d",
    "type": "text",
    "x": 330.0,
-   "y": 1772.0,
+   "y": 1824.0,
    "width": 240.0,
    "height": 20.0,
    "angle": 0,
@@ -7660,7 +7729,7 @@ Getting things done
    "x": 615.0,
    "y": -96.0,
    "width": -165.0,
-   "height": 1846.0,
+   "height": 1898.0,
    "angle": 0,
    "strokeColor": "#0c8599",
    "backgroundColor": "transparent",
@@ -7689,7 +7758,7 @@ Getting things done
     ],
     [
      -165.0,
-     1846.0
+     1898.0
     ]
    ],
    "endArrowhead": "arrow",
@@ -7702,7 +7771,7 @@ Getting things done
    "id": "cc1bf06a892ae7d8",
    "type": "rectangle",
    "x": 354.0,
-   "y": 1840.0,
+   "y": 1892.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -7731,7 +7800,7 @@ Getting things done
    "id": "8e3c708e0e7602df",
    "type": "text",
    "x": 354.0,
-   "y": 1851.0,
+   "y": 1903.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
