@@ -34,7 +34,7 @@ metadata_verifiees: false
   1. la charte,
   2. les clefs racines, 
   3. la liste des membres, identifiés chacun par leur pseudonyme, leur clef publique, leur note de comportement coopératif, la date de dernière mise à jour de leur note de comportement coopératif, et :
-     - dans le cas d’une admission robuste, le hashcode de son triplet identifiant,
+     - dans le cas d’une admission robuste, le hashcode de son triplet identifiant, et la date à laquelle il a quitté la communauté,
      - dans le cas de l’activation de l’Annuaire Distribué, la liste des pseudonymes de ses N membres “aval” et des pseudonymes de ses N membres “amont”, chacun de ces membres étant numéroté de 1 à N (avec N = le nombre de membres “amont”, et donc aussi de membres “aval”, pour chaque membre dans l’Annuaire Distribué, défini dans la charte)
   4. la liste des groupes de travail, créés, actifs et clos,
   5. pour chaque membre, la liste des messages privés qui lui sont destinés,
