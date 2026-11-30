@@ -14,9 +14,10 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-08-16
-date_modification: 2026-11-27
-confidentialite: privee
-publication: []
+date_modification: 2026-11-30
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: false
 metadata_verifiees: false
 excalidraw-plugin: parsed
@@ -84,8 +85,6 @@ MU26 01 Sujet et cahier des cha…
 MU26 02 Mise en place du projet
 
 MU26 03 Élicitation
-
-MU26 04 Glossaire métier
 
 MU26 05 Scénarios
 
@@ -2120,77 +2119,10 @@ MU 08 Fichiers Python
    "baseline": 11
   },
   {
-   "id": "fe6c011c0f514cd9",
-   "type": "rectangle",
-   "x": 24.0,
-   "y": 1436.0,
-   "width": 216.0,
-   "height": 42,
-   "angle": 0,
-   "strokeColor": "#e8590c",
-   "backgroundColor": "#f8f9fa",
-   "fillStyle": "solid",
-   "strokeWidth": 1,
-   "strokeStyle": "solid",
-   "roughness": 1,
-   "opacity": 100,
-   "groupIds": [],
-   "frameId": null,
-   "roundness": {
-    "type": 3
-   },
-   "seed": 1,
-   "version": 1,
-   "versionNonce": 1,
-   "isDeleted": false,
-   "boundElements": [],
-   "updated": 1,
-   "link": "[[MU26 04 Glossaire métier]]",
-   "locked": false
-  },
-  {
-   "id": "b847a6b6f670df6d",
-   "type": "text",
-   "x": 24.0,
-   "y": 1447.0,
-   "width": 216.0,
-   "height": 16.25,
-   "angle": 0,
-   "strokeColor": "#1e1e1e",
-   "backgroundColor": "transparent",
-   "fillStyle": "solid",
-   "strokeWidth": 2,
-   "strokeStyle": "solid",
-   "roughness": 1,
-   "opacity": 100,
-   "groupIds": [],
-   "frameId": null,
-   "roundness": null,
-   "seed": 1,
-   "version": 1,
-   "versionNonce": 1,
-   "isDeleted": false,
-   "boundElements": [],
-   "updated": 1,
-   "link": null,
-   "locked": false,
-   "text": "MU26 04 Glossaire métier",
-   "rawText": "MU26 04 Glossaire métier",
-   "originalText": "MU26 04 Glossaire métier",
-   "fontSize": 13,
-   "fontFamily": 2,
-   "textAlign": "center",
-   "verticalAlign": "middle",
-   "containerId": "fe6c011c0f514cd9",
-   "lineHeight": 1.25,
-   "autoResize": false,
-   "baseline": 11
-  },
-  {
    "id": "b37961350fab3c75",
    "type": "rectangle",
    "x": 24.0,
-   "y": 1488.0,
+   "y": 1436.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -2219,7 +2151,7 @@ MU 08 Fichiers Python
    "id": "3306c636d7ce2d4d",
    "type": "text",
    "x": 24.0,
-   "y": 1499.0,
+   "y": 1447.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -2257,7 +2189,7 @@ MU 08 Fichiers Python
    "id": "3354210581022003",
    "type": "rectangle",
    "x": 24.0,
-   "y": 1540.0,
+   "y": 1488.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -2286,7 +2218,7 @@ MU 08 Fichiers Python
    "id": "9764230bd027fcbe",
    "type": "text",
    "x": 24.0,
-   "y": 1551.0,
+   "y": 1499.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -2324,7 +2256,7 @@ MU 08 Fichiers Python
    "id": "264d1fc0b5dec7de",
    "type": "rectangle",
    "x": 24.0,
-   "y": 1592.0,
+   "y": 1540.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -2353,7 +2285,7 @@ MU 08 Fichiers Python
    "id": "924a060452a47b69",
    "type": "text",
    "x": 24.0,
-   "y": 1603.0,
+   "y": 1551.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
@@ -2391,7 +2323,7 @@ MU 08 Fichiers Python
    "id": "31e393b3eaa9564b",
    "type": "rectangle",
    "x": 24.0,
-   "y": 1644.0,
+   "y": 1592.0,
    "width": 216.0,
    "height": 42,
    "angle": 0,
@@ -2420,7 +2352,7 @@ MU 08 Fichiers Python
    "id": "c4da27e75c9d9b7c",
    "type": "text",
    "x": 24.0,
-   "y": 1655.0,
+   "y": 1603.0,
    "width": 216.0,
    "height": 16.25,
    "angle": 0,
