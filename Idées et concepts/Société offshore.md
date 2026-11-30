@@ -6,21 +6,22 @@ type: fiche
 statut: actif
 para: ressource
 domaines:
-- enseignement
+  - enseignement
 themes:
-- droit
-- fiscalite
-- entreprise
+  - droit
+  - fiscalite
+  - entreprise
 resume: Notions d'établissement stable et de siège de direction effective, déterminantes pour la fiscalité des sociétés créées à l'étranger.
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 langue: fr
 date_creation: 2024-03-01
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Les notions d'établissement stable et de siège de direction effective sont essentielles pour comprendre la fiscalité et la réglementation applicable aux sociétés créées en offshore. Voici une explication de ces termes:
 

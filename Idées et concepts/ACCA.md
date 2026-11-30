@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NT0VPKCRB2JB92R0BX"
-titre: "ACCA"
+uid: 01M02JG1NT0VPKCRB2JB92R0BX
+titre: ACCA
 type: concept
 statut: actif
 para: ressource
@@ -13,14 +13,15 @@ themes:
   - redaction
 resume: "Framework de copywriting ACCA : Attention, Curiosité, Crédibilité, Action."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 ACCA est un framework de [[Copywritting]]
  

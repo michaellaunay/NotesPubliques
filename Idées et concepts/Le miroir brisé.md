@@ -6,21 +6,22 @@ type: concept
 statut: actif
 para: ressource
 domaines:
-- enseignement
-- communication
+  - enseignement
+  - communication
 themes:
-- psychologie
-- biais-cognitifs
+  - psychologie
+  - biais-cognitifs
 resume: Concept désignant la tendance à s'en prendre au porteur d'une nouvelle qui déplaît plutôt qu'au message.
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 langue: fr
 date_creation: 2023-03-07
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # Résumé
 Lorsque le message nous déplaît, nous avons tendance à critiquer le porteur de la nouvelle.

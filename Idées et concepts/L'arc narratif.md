@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NWE1FMWA49PVVQB3KN"
-titre: "L'arc narratif"
+uid: 01M02JG1NWE1FMWA49PVVQB3KN
+titre: L'arc narratif
 type: concept
 statut: actif
 para: ressource
@@ -11,16 +11,17 @@ themes:
   - narration
   - ecriture
   - game-design
-resume: "Structure en six temps de l'arc narratif, du monde ordinaire à la morale."
+resume: Structure en six temps de l'arc narratif, du monde ordinaire à la morale.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-18
 date_modification: 2023-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 La quête du héro :
 

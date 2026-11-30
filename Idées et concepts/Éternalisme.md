@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1P09RRGVQH9N5KG5AJY"
-titre: "Éternalisme"
+uid: 01M02JG1P09RRGVQH9N5KG5AJY
+titre: Éternalisme
 type: concept
 statut: actif
 para: ressource
@@ -12,16 +12,17 @@ themes:
   - physique
   - temps
   - relativite
-resume: "Théorie philosophique selon laquelle passé, présent et futur existent également, et son histoire de l'Antiquité à la relativité."
+resume: Théorie philosophique selon laquelle passé, présent et futur existent également, et son histoire de l'Antiquité à la relativité.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2025-04-03
 date_modification: 2025-04-03
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Voir [Personne ne sait ce qu'est le temps | @patrick_baud](https://youtube.com/shorts/DUhCOa0HDnc)
 

@@ -1,10 +1,10 @@
 ---
 schema_version: 1
-uid: "01M02JG1NX8ZDZMQ5VQKAWP116"
-titre: "Le Voyage du héros"
+uid: 01M02JG1NX8ZDZMQ5VQKAWP116
+titre: Le Voyage du héros
 aliases:
-  - "Monomythe"
-  - "Joseph Campbell"
+  - Monomythe
+  - Joseph Campbell
 type: concept
 statut: actif
 para: ressource
@@ -14,16 +14,17 @@ themes:
   - narration
   - ecriture
   - mythologie
-resume: "Étapes du monomythe de Joseph Campbell, schéma narratif commun à de nombreux récits."
+resume: Étapes du monomythe de Joseph Campbell, schéma narratif commun à de nombreux récits.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Les étapes du monomythe, également connues sous le nom du "voyage du héros" de Joseph Campbell, sont un schéma narratif commun qui se retrouve dans de nombreux récits à travers différentes cultures. Principales étapes du monomythe :
 

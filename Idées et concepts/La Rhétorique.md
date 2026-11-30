@@ -6,22 +6,23 @@ type: concept
 statut: actif
 para: ressource
 domaines:
-- enseignement
-- communication
+  - enseignement
+  - communication
 themes:
-- rhetorique
-- argumentation
-- philosophie
+  - rhetorique
+  - argumentation
+  - philosophie
 resume: Présentation de la rhétorique comme art de persuader par le langage, l'argumentation et les techniques de communication.
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 La rhétorique est l'art de persuader, influencer et convaincre un public à travers l'utilisation efficace du langage, de l'argumentation et des techniques de communication. C'est une discipline qui remonte à l'Antiquité grecque, où elle était considérée comme une compétence essentielle pour les orateurs et les hommes d'État.
 

@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NV804WTVY5QGNX0GG2"
-titre: "Growth hacking"
+uid: 01M02JG1NV804WTVY5QGNX0GG2
+titre: Growth hacking
 type: concept
 statut: actif
 para: ressource
@@ -11,16 +11,17 @@ themes:
   - marketing
   - growth-hacking
   - startup
-resume: "Approche marketing axée sur la croissance rapide, popularisée par Sean Ellis en 2010."
+resume: Approche marketing axée sur la croissance rapide, popularisée par Sean Ellis en 2010.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Le growth hacking est une approche innovante du marketing axée sur la croissance rapide et exponentielle d'une entreprise ou d'un produit. Contrairement aux méthodes traditionnelles de marketing, le growth hacking se concentre sur l'utilisation de techniques créatives, l'expérimentation rapide et l'analyse des données pour identifier les tactiques les plus efficaces pour atteindre les objectifs de croissance.
 

@@ -1,10 +1,10 @@
 ---
 schema_version: 1
-uid: "01M02JG1NYC8CR0BD19EG3HG0N"
-titre: "Les 4P"
+uid: 01M02JG1NYC8CR0BD19EG3HG0N
+titre: Les 4P
 aliases:
-  - "Mix marketing"
-  - "Marketing mix"
+  - Mix marketing
+  - Marketing mix
 type: concept
 statut: actif
 para: ressource
@@ -15,14 +15,15 @@ themes:
   - strategie
 resume: "Les quatre composantes du mix marketing : produit, prix, place et promotion."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Les 4P du marketing, également connus sous le nom de "Mix Marketing" ou "Marketing Mix", sont les éléments fondamentaux qui composent une stratégie marketing pour commercialiser un produit ou un service. Les 4P sont :
 

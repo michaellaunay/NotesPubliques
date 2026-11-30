@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NYKD2TMAQ9EJTVDVV5"
-titre: "PASTOR"
+uid: 01M02JG1NYKD2TMAQ9EJTVDVV5
+titre: PASTOR
 type: concept
 statut: actif
 para: ressource
@@ -11,16 +11,17 @@ themes:
   - marketing
   - copywriting
   - vente
-resume: "Framework PASTOR décrivant les étapes d'une présentation de vente."
+resume: Framework PASTOR décrivant les étapes d'une présentation de vente.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 PASTOR est un acronyme utilisé pour décrire les étapes principales d'une stratégie de vente ou de présentation de vente. Chaque lettre de l'acronyme représente une étape du processus :
 

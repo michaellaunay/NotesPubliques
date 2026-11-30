@@ -1,9 +1,9 @@
 ---
 schema_version: 1
-uid: "01M02JG1NVG9XD1JA8X2TVTJ6M"
-titre: "Effet Baader-Meinhof"
+uid: 01M02JG1NVG9XD1JA8X2TVTJ6M
+titre: Effet Baader-Meinhof
 aliases:
-  - "Illusion de fréquence"
+  - Illusion de fréquence
 type: concept
 statut: actif
 para: ressource
@@ -13,16 +13,17 @@ themes:
   - sciences-cognitives
   - biais-cognitifs
   - psychologie
-resume: "Biais de fréquence illusoire faisant paraître omniprésent ce que l'on vient d'apprendre."
+resume: Biais de fréquence illusoire faisant paraître omniprésent ce que l'on vient d'apprendre.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-04-16
 date_modification: 2023-05-21
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 L'effet Baader-Meinhof, également connu sous le nom de "phénomène de fréquence illusoire" ou "biais de fréquence". L'effet Baader-Meinhof se produit lorsque vous apprenez quelque chose de nouveau, comme un mot ou une idée, et que vous commencez soudainement à le remarquer partout. Il donne l'impression que cette chose est devenue beaucoup plus fréquente alors qu'en réalité, c'est votre conscience de cette chose qui a augmenté.
 

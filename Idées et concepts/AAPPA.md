@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NSTSTW5JBHJYVSVSPJ"
-titre: "AAPPA"
+uid: 01M02JG1NSTSTW5JBHJYVSVSPJ
+titre: AAPPA
 type: concept
 statut: actif
 para: ressource
@@ -13,14 +13,15 @@ themes:
   - redaction
 resume: "Framework de copywriting AAPPA : Attention, Avis, Preuve, Poussée, Action."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 AAPPA est un framework de Copywriting (voir note [[Le Copywriting]])
 - A : Attention (Attention) : Comme dans le framework [[ACCA]], capturer l'attention du lecteur dès le début du message.

@@ -1,10 +1,10 @@
 ---
 schema_version: 1
-uid: "01M02JG1NZQ5PR5R0FXZAXAWN5"
-titre: "Toyota Production System"
+uid: 01M02JG1NZQ5PR5R0FXZAXAWN5
+titre: Toyota Production System
 aliases:
-  - "TPS"
-  - "Lean"
+  - TPS
+  - Lean
 type: concept
 statut: actif
 para: ressource
@@ -15,16 +15,17 @@ themes:
   - lean
   - toyota-production-system
   - industrie
-resume: "Système de production Toyota reposant sur le jidoka et le juste-à-temps, à l'origine de la philosophie lean."
+resume: Système de production Toyota reposant sur le jidoka et le juste-à-temps, à l'origine de la philosophie lean.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-14
 date_modification: 2023-08-14
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Le **Toyota Production System (TPS)** est un système de gestion de la production développé par Toyota qui repose sur deux piliers fondamentaux : le "jidoka" (automatisation avec une touche d'humanité) et le "juste-à-temps". Le TPS vise à éliminer les gaspillages dans le processus de production, à améliorer la qualité des produits et à augmenter l'efficacité globale de la production. 
 

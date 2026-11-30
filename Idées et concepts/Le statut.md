@@ -1,9 +1,9 @@
 ---
 schema_version: 1
-uid: "01M02JG1NX83AZQPTBAAC7TXTT"
-titre: "Le statut"
+uid: 01M02JG1NX83AZQPTBAAC7TXTT
+titre: Le statut
 aliases:
-  - "The Status Game"
+  - The Status Game
 type: concept
 statut: actif
 para: ressource
@@ -13,16 +13,17 @@ themes:
   - sociologie
   - psychologie
   - societe
-resume: "Synthèse du livre The Status Game de Will Storr sur le statut comme position relative dans le groupe et moteur du comportement."
+resume: Synthèse du livre The Status Game de Will Storr sur le statut comme position relative dans le groupe et moteur du comportement.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Will Storr dans son livre "The status game" propose 
 

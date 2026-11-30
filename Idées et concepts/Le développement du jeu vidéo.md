@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NXPX051VQ2PGH3G2DT"
-titre: "Le développement du jeu vidéo"
+uid: 01M02JG1NXPX051VQ2PGH3G2DT
+titre: Le développement du jeu vidéo
 type: idee
 statut: actif
 para: ressource
@@ -12,17 +12,18 @@ themes:
   - game-design
   - pedagogie
   - economie
-resume: "Notes sur le game design et le financement du jeu vidéo, avec l'idée d'un jeu pédagogique inspiré de Zelda et Dragon Quest."
+resume: Notes sur le game design et le financement du jeu vidéo, avec l'idée d'un jeu pédagogique inspiré de Zelda et Dragon Quest.
 maturite: exploree
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-12-27
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Voir l'histoire de Zelda pour avoir une idée du "game design" (faire des bosses qui soient des fantômes des savants et qui posent des défis de maths ou d'histoire, par exemple le fantôme d'Archimède qui pour se réveiller demande des artefacts grecs anciens ou demande qu'on lui parle de la guerre entre Rome et Syracuse  ce qui poussera à la quête du savoir ) [The Legend of Zelda, la naissance mystérieuse d'une saga légendaire | Documentaire sur Zelda 1 (NES) | Sakharu](https://youtu.be/0U5SmpJXLb0)
 

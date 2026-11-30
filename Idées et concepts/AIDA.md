@@ -1,9 +1,9 @@
 ---
 schema_version: 1
-uid: "01M02JG1NT9AKC67VFR4YMW9D7"
-titre: "AIDA"
+uid: 01M02JG1NT9AKC67VFR4YMW9D7
+titre: AIDA
 aliases:
-  - "PAS"
+  - PAS
 type: concept
 statut: actif
 para: ressource
@@ -13,16 +13,17 @@ themes:
   - marketing
   - copywriting
   - redaction
-resume: "Frameworks rédactionnels AIDA et PAS (Problème, Agitation, Solution) pour capter l'attention et déclencher l'action."
+resume: Frameworks rédactionnels AIDA et PAS (Problème, Agitation, Solution) pour capter l'attention et déclencher l'action.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-04-16
 date_modification: 2023-05-21
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 **PAS** : Problème, agitation, solution
 

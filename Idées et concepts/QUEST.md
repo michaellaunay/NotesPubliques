@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NZX1BKKMC9CW0VBW9B"
-titre: "QUEST"
+uid: 01M02JG1NZX1BKKMC9CW0VBW9B
+titre: QUEST
 type: concept
 statut: actif
 para: ressource
@@ -11,16 +11,17 @@ themes:
   - marketing
   - innovation
   - copywriting
-resume: "Framework QUEST appliqué au développement de produits et au marketing de l'innovation."
+resume: Framework QUEST appliqué au développement de produits et au marketing de l'innovation.
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 QUEST est un framework utilisé dans le marketing, en particulier pour le développement de produits et le marketing de l'innovation. Chaque lettre de l'acronyme QUEST représente une étape du processus :
 

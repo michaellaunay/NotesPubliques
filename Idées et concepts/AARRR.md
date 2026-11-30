@@ -1,9 +1,9 @@
 ---
 schema_version: 1
-uid: "01M02JG1NTVJ7XHWNDGYVB39GW"
-titre: "AARRR"
+uid: 01M02JG1NTVJ7XHWNDGYVB39GW
+titre: AARRR
 aliases:
-  - "Pirate Metrics"
+  - Pirate Metrics
 type: concept
 statut: actif
 para: ressource
@@ -15,14 +15,15 @@ themes:
   - metriques
 resume: "Framework AARRR, ou Pirate Metrics, qui suit le parcours client en cinq étapes : acquisition, activation, rétention, recommandation, revenu."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Le framework AARRR, également appelé le modèle Pirate Metrics, est l'un des principaux outils utilisés dans le growth hacking pour suivre et analyser le parcours du client à travers différentes étapes du cycle de vie du client. Chaque lettre de l'acronyme AARRR représente une étape spécifique :
 

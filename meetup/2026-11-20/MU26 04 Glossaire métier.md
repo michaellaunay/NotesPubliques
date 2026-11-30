@@ -22,7 +22,8 @@ rag: true
 schema_version: 1
 uid: 01M7WTJM3BHT19D6K1BCW46SY0
 date_creation: 2026-11-20
-publication: []
+publication:
+  - notes-publiques
 date_modification: 2026-11-20
 metadata_verifiees: true
 ---

@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-uid: "01M02JG1NZYGMHCVCTA6WTH4X3"
-titre: "SLAP"
+uid: 01M02JG1NZYGMHCVCTA6WTH4X3
+titre: SLAP
 type: concept
 statut: actif
 para: ressource
@@ -13,14 +13,15 @@ themes:
   - redaction
 resume: "Framework de copywriting SLAP : Stop, Look, Act, Purchase."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 SLAP est un framework de [[Le Copywriting]]
 - S : Stop (Stop) : Arrêter le lecteur dans sa lecture en capturant son attention dès les premiers mots.

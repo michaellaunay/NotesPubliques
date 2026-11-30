@@ -1,9 +1,9 @@
 ---
 schema_version: 1
-uid: "01M02JG1NY6WG0SBTPHZ84W0YM"
-titre: "MAYA"
+uid: 01M02JG1NY6WG0SBTPHZ84W0YM
+titre: MAYA
 aliases:
-  - "Most Advanced Yet Acceptable"
+  - Most Advanced Yet Acceptable
 type: concept
 statut: actif
 para: ressource
@@ -15,14 +15,15 @@ themes:
   - marketing
 resume: "Principe MAYA de Raymond Loewy : une innovation doit être la plus avancée possible tout en restant acceptable."
 auteurs:
-  - "Michaël Launay"
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2023-08-02
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 Le framework MAYA (Most Advanced Yet Acceptable) est un concept couramment utilisé dans le domaine du design, du marketing et de l'innovation. Il a été popularisé par Raymond Loewy, un célèbre designer industriel du XXe siècle, et il est souvent utilisé pour décrire une approche d'innovation ou de conception qui vise à équilibrer la nouveauté et la familiarité pour maximiser l'acceptation du public.
 

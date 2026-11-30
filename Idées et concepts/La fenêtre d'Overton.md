@@ -3,26 +3,27 @@ schema_version: 1
 uid: 01M02JG1NWYY9VV3AZH3YVRKBG
 titre: La fenêtre d'Overton
 aliases:
-- Overton
+  - Overton
 type: concept
 statut: actif
 para: ressource
 domaines:
-- enseignement
-- communication
+  - enseignement
+  - communication
 themes:
-- politique
-- societe
+  - politique
+  - societe
 resume: Concept décrivant la gamme d'idées jugées acceptables par le grand public à un moment donné, et son déplacement.
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 langue: fr
 date_creation: 2023-08-02
 date_modification: 2026-08-18
-confidentialite: privee
-publication: []
+confidentialite: publique
+publication:
+  - notes-publiques
 rag: true
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 La "fenêtre d'Overton" est un concept politique qui décrit la gamme d'idées et de politiques qui sont considérées comme acceptables ou faisables par le grand public à un moment donné. Cette notion a été développée par Joseph P. Overton, un analyste politique du Mackinac Center for Public Policy, dans les années 1990.
 
