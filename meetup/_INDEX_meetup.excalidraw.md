@@ -14,7 +14,7 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-08-16
-date_modification: 2026-11-30
+date_modification: 2026-12-01
 confidentialite: publique
 publication:
   - notes-publiques

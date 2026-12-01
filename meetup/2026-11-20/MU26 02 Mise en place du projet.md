@@ -89,7 +89,7 @@ kunereti/
 └── scripts/               ce qui génère suivi.md et crud.md
 ```
 
-Dans ce coffre, les mêmes livrables portent d'autres noms : [[KR Glossaire métier]], [[KR Analyse]], les fiches `KR Scénario NN …` et les croquis de `kunereti/kunereti_images/`.
+Dans ce coffre, les mêmes livrables portent d'autres noms : [[KR Glossaire métier]], [[KR Analyse]], les fiches `KR Scénario NN …` et les croquis de `projets/Kunereti/kunereti_images/`.
 
 # Le fichier de consignes
 

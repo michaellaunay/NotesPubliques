@@ -87,7 +87,7 @@ cadre.
 
 Le croquis réel :
 
-![[kunereti/kunereti_images/kunereti_croquis_01_rejoindre.excalidraw]]
+![[projets/Kunereti/kunereti_images/kunereti_croquis_01_rejoindre.excalidraw]]
 
 Trois conseils pratiques.
 

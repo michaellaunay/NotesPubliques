@@ -27,8 +27,7 @@ Le filtre est appliqué au niveau du dossier :
 | `réflexions/` | textes personnels sur l'informatique et la connaissance |
 | `Idées et concepts/` | fiches de concepts, frameworks, modèles |
 | `meetup/` | supports de meetups |
-| `kunereti/` | projet Kunereti (kunereti.org) : délibération répartie sans serveur central, analyse et scénarios |
-| `projets/` | un sous-dossier par projet — `projets/Lulilo/` : scanner libre de livres grand format, note de présentation et sujet de stage |
+| `projets/` | un sous-dossier par projet — `projets/Kunereti/` (kunereti.org) : délibération répartie sans serveur central, analyse et scénarios ; `projets/Lulilo/` : scanner libre de livres grand format, note de présentation et sujet de stage |
 | `templates/` | modèles de notes |
 | `.nojekyll`, `index.html` | configuration de GitHub Pages |
 
