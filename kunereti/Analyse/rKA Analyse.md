@@ -130,7 +130,7 @@ Le parcours nominal d'une proposition enchaîne les scénarios 8 (contribution),
 
 - **Acteur** : néant
 - **Scénario** : La candidature de Chloé déclenche le processus d’admission léger. Lors du dépôt de candidature, le système vérifie que (1) Chloé est une personne réelle et (2) le pseudonyme choisi par Chloé n’est pas déjà utilisé par un membre. Lorsque ces vérifications sont faites, Chloé devient membre.
-- **Fiche** : rKA Scénario 03b Admettre un candidat en mode léger
+- **Fiche** : rKA Scénario 03a Admettre un candidat en mode léger
 
 ### 3b. **Admettre un candidat en mode robuste**
 
@@ -338,11 +338,17 @@ Les membres “amont” et les membres “aval” du membre démissionnaire, ex�
 - **Scénario** : Le fil sur le financement dépasse soixante messages. L'agent synthétiseur en rédige un résumé : les positions en présence, qui les tient, et ce qu'aucun amendement ne couvre encore. La synthèse est toujours affichée comme écrite par une machine. Elle n'arbitre pas et ne recommande aucun vote.
 - **Fiche** : [[KR Scénario 26 Synthétiser un fil de discussion]]
 
-### 27. **Envoyer un message privé à un autre membre de la communauté**
+### 27a. **Envoyer un message privé à un autre membre de la communauté**
 
 - **Acteur** : Alice et Bob, membres
 - **Scénario** : Alice veut dire à Bob, sans que qui que ce soit ne le lise, qu'elle trouve son amendement prématuré. Son application chiffre le message pour la clé publique de Bob et pour la sienne, puis le dépose sur le dépôt de la communauté sur la liste des messages destinés à Bob. Le dépôt de la communauté ne révèle que l'existence du message et sa taille.
-- **Fiche** : rKA Scénario 27 Envoyer un message privé à un autre membre de la communauté
+- **Fiche** : rKA Scénario 27a Envoyer un message privé à un autre membre de la communauté
+
+### 27b. **Échanger des messages privés entre un candidat et ses Vérificateurs**
+
+- **Acteur** : Chloé, candidate dans une admission en mode “robuste”; Emile, Fatou et Gerhard, les membres tirés au sort pour être les Vérificateurs de ses données d’identité et de ses conditions pour être membre
+- **Scénario** : Chloé est candidate dans la procédure d’admission en mode robuste (Scénario 03b). Le système a procédé aux premières vérifications (présomption d’humanité, unicité de son pseudonyme). La candidature de Chloé est donc dans l’état *applied*. Elle a enregistré localement son triplet identifiant (tel que défini dans le glossaire métier). Ses vérificateurs (Emile, Fatou et Gerhard) sont définis. L’application de Chloé chiffre un message, contenant le triplet identifiant qu’elle a enregistré lors de sa candidature, pour la clé publique d’Emile et pour la sienne, puis le dépose sur le dépôt de la communauté sur la liste des messages destinés à Emile. Ce message n’est pas visible par Chloé, et elle ne peut pas le modifier. Le dépôt de la communauté ne révèle que l'existence du message et sa taille. La procédure est répétée pour les messages destinés à chacun de ses Vérificateurs. Symétriquement, Emile, Fatou et Gerhard envoient chacun à Chloé un message privé contenant l’adresse de courriel sur laquelle il ou elle souhaite recevoir la copie partielle de ses documents d’identité.
+- **Fiche** : rKA Scénario 27b. Échanger des messages privés entre un candidat et ses Vérificateurs
 
 ### 28. **Signaler un contenu et le faire juger**
 
