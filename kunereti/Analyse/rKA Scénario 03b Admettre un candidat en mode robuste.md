@@ -1,192 +1,162 @@
 ---
-scenario: "03b"
-title: "Admettre un candidat en mode robuste"
-application: "reteKuneAgi"
+statut: brouillon
+para: projet
+domaines:
+  - recherche
+auteurs:
+  - Michaël Launay
+  - Sergio Arbarviro
+confidentialite: publique
+publication:
+  - notes-publiques
+rag: true
+titre: rKA Scénario 03b : Admettre un candidat en mode robuste
+type: document
+themes:
+  - genie-logiciel
+  - scenarios
+  - cryptographie
+  - securite
+  - gouvernance
+  - retekun eagi
+resume: Lorsqu'une communauté utilise le mode d'admission robuste, l'application effectue des contrôles préalables, puis des membres tirés au sort vérifient l'identité du candidat et son respect des conditions d'adhésion. Le scénario couvre aussi le cas où une personne retrouve son identité numérique après avoir perdu ses clés, ainsi que celui de la réplication d'une communauté existante.
+schema_version: 1
+langue: fr
+metadata_verifiees: false
 ---
 
-# Scénario 03b — Admettre un candidat en mode robuste
+# Admettre un candidat en mode robuste
 
 ## Résumé
 
-Ce scénario décrit l’admission d’une personne candidate lorsque la Charte de la communauté impose le mode de vérification robuste.
+Dans une communauté ayant choisi le mode d'admission robuste, la candidature de Chloé déclenche une procédure comportant deux niveaux de vérification.
 
-Après les contrôles automatisés préliminaires, l’application vérifie que le hashcode du triplet identifiant déclaré par la personne candidate ne correspond à aucun membre actuel ni à aucun ancien membre encore soumis à la période de quarantaine prévue par la Charte.
+L'application effectue d'abord des contrôles automatiques : elle vérifie que Chloé est une personne réelle, puis que sa candidature satisfait l'une des deux conditions suivantes :
 
-Si ces contrôles sont concluants, l’application tire au sort des vérificateurs parmi les membres de la communauté. La candidature passe alors à l’état `under_verification`. Le triplet identifiant est transmis automatiquement, en clair et par message privé individuel, depuis l’appareil de la personne candidate à chacun des vérificateurs désignés. Ceux-ci procèdent ensuite à la vérification humaine de son identité et des conditions d’admission.
+- **Proposition A — admission d'un nouveau membre :** le pseudonyme choisi n'est pas déjà utilisé par un membre et le hashcode du triplet identifiant fourni n'est pas présent parmi ceux des membres actuels ou des anciens membres encore soumis à la quarantaine ;
+- **Proposition B — récupération ou réplication :** le pseudonyme et le hashcode du triplet identifiant fourni sont déjà présents dans le même enregistrement de la liste des membres. Ce cas concerne notamment la récupération de son identité après une perte de clés (scénario 04b) et la fondation d'une communauté à partir d'une communauté existante (scénario 01b).
 
-L’admission est prononcée si la majorité des avis exprimés est favorable dans le délai prévu. Les vérificateurs déposent dans le dépôt des attestations signées ne contenant aucune information personnelle.
+Si l'une de ces propositions est satisfaite, des vérificateurs humains sont tirés au sort parmi les membres de la communauté. Ils vérifient, hors des dépôts, que le triplet identifiant déclaré correspond aux documents officiels de la personne et que celle-ci satisfait les conditions d'adhésion prévues par la Charte.
 
-## Acteurs
+Les transmissions du triplet identifiant de Chloé aux vérificateurs et des adresses de courriel des vérificateurs à Chloé s'effectuent par messages privés, conformément au scénario 27b.
 
-- **Chloé** : personne candidate à l’admission en mode robuste.
-- **L’application reteKuneAgi installée sur l’appareil de Chloé** : réalise les contrôles automatisés, calcule le hashcode, effectue le tirage au sort et transmet automatiquement le triplet identifiant aux vérificateurs désignés.
-- **Les vérificateurs** : membres de la communauté tirés au sort pour examiner la candidature et vérifier l’identité de Chloé ainsi que le respect des conditions d’admission.
-- **Le vérificateur de la forge** : contrôle la régularité technique de la transition d’état, notamment le tirage au sort et le décompte des attestations.
-- **L’autorité de la communauté** : peut autoriser l'intégration de la transition d'état dans le dépôt.
-- **Le dépôt** : conserve les données publiques de la candidature et les éléments nécessaires à la vérification de la régularité de la procédure.
+Chaque vérificateur dépose ensuite une attestation signée. Lorsque suffisamment d'attestations ont été réunies, la personne est admise. Les attestations sont enregistrées dans son compte sur le dépôt de communauté.
+
+## Acteurs en jeu
+
+- **Chloé** : candidate souhaitant rejoindre la communauté.
+- **Application reteKuneAgi** : effectue les contrôles automatiques, sélectionne les vérificateurs et organise les échanges nécessaires à la vérification.
+- **Vérificateurs humains** : membres tirés au sort pour vérifier l'identité de Chloé et son respect des conditions d'adhésion.
+- **Vérificateur logiciel** : contrôle la conformité technique des écritures proposées au dépôt de communauté.
+- **Autorité de la communauté** : intervient, le cas échéant, dans la validation des opérations de dépôt conformément aux règles de gouvernance.
 
 ## Prérequis
 
-- Chloé a engagé la procédure de candidature décrite dans le scénario 02.
-- Elle a accepté la Charte de la communauté et choisi un pseudonyme.
-- Elle a déclaré son triplet identifiant lors de son inscription. Celui-ci est conservé temporairement sur son appareil et n’est pas publié en clair dans le dépôt.
-- La candidature est enregistrée dans le dépôt avec l’état `applied`.
-- Le dépôt contient les hashcodes des triplets identifiants des membres actuels et ceux des anciens membres dont la période de quarantaine n’est pas achevée.
-- La durée de quarantaine est définie dans la Charte.
-- La Charte définit les paramètres de la procédure de vérification robuste, notamment le nombre de vérificateurs et le délai qui leur est accordé.
+- La communauté a été fondée et dispose d'un dépôt de communauté fonctionnel.
+- La Charte prévoit une admission en mode robuste.
+- Chloé a présenté sa candidature selon la procédure du scénario 02.
+- Chloé a renseigné son pseudonyme et son triplet identifiant lors de son inscription.
 
-## Déroulement
+## Étapes du scénario
 
-### 1. Contrôles automatisés préliminaires
+1. **Déclenchement de la procédure.** La candidature de Chloé, enregistrée dans le dépôt de communauté, déclenche la procédure d'admission robuste. Elle est initialement dans l'état `applied`.
 
-L’application effectue les mêmes contrôles automatisés que dans le scénario 03a :
+2. **Vérification préalable de l'humanité.** L'application vérifie que Chloé est une personne réelle et non un robot, selon la même procédure que celle décrite dans le scénario 03a. Si ce contrôle échoue, la candidature est refusée et la procédure s'arrête.
 
-- vérification de la preuve ou de la forte présomption d’humanité, selon le mécanisme qui sera défini ;
-- vérification de l’unicité du pseudonyme parmi les pseudonymes des membres existants.
+3. **Contrôles automatiques relatifs au pseudonyme et au triplet identifiant.** L'application examine si l'une des deux propositions suivantes est satisfaite :
 
-Si l’un de ces contrôles échoue, la candidature est refusée. Elle n’est pas conservée dans le dépôt comme candidature active. Chloé peut présenter une nouvelle candidature après un délai d’attente de 10 secondes.
+   - **Proposition A — nouveau membre :**
+     - le pseudonyme choisi par Chloé n'est pas déjà utilisé par un membre ;
+     - le hashcode du triplet identifiant fourni par Chloé n'est présent ni parmi les hashcodes des membres actuels, ni parmi ceux des personnes ayant quitté la communauté depuis une durée inférieure à la durée de quarantaine définie par la Charte.
 
-### 2. Vérification de l’unicité du triplet identifiant
+   - **Proposition B — récupération d'une identité ou réplication d'une communauté :**
+     - le pseudonyme de Chloé et le hashcode du triplet identifiant qu'elle a fourni sont tous deux présents dans le même enregistrement de la liste des membres.
 
-Si les contrôles préliminaires sont concluants, l’application calcule le hashcode du triplet identifiant déclaré par Chloé.
+   La proposition A correspond à l'admission ordinaire d'un nouveau membre. La proposition B correspond notamment à la récupération d'une identité après perte des clés (scénario 04b) ou à la réplication d'une communauté existante (scénario 01b).
 
-Elle compare ce hashcode à ceux enregistrés dans le dépôt pour :
+   Si aucune des deux propositions n'est satisfaite, la candidature est refusée et la procédure s'arrête.
 
-- les membres actuels de la communauté ;
-- les anciens membres dont la période de quarantaine définie par la Charte n’est pas achevée.
+4. **Tirage au sort des vérificateurs.** Si la proposition A ou la proposition B est satisfaite, l'application tire au sort les vérificateurs parmi les membres de la communauté. Le nombre de vérificateurs et le délai dont ils disposent sont définis par la Charte ; leurs valeurs par défaut sont respectivement trois vérificateurs et dix jours.
 
-Si le hashcode existe déjà, la candidature est refusée. Elle n’est pas conservée dans le dépôt comme candidature active. Chloé peut présenter une nouvelle candidature après un délai d’attente de 10 secondes.
+5. **Transmission du triplet identifiant et des adresses de courriel.** Après le tirage au sort, le triplet identifiant de Chloé est transmis individuellement à chacun des vérificateurs, et chaque vérificateur communique à Chloé son adresse de courriel. Ces deux types de transmission s'effectuent par messages privés, selon la procédure décrite dans le scénario 27b : le message contenant le triplet identifiant est généré automatiquement par l'application de Chloé, tandis que chaque vérificateur adresse individuellement son adresse de courriel à Chloé.
 
-La période de quarantaine permet ainsi d’empêcher qu’une personne ayant quitté la communauté puisse la rejoindre à nouveau avant l’expiration de la durée prévue par la Charte.
+6. **Transmission des justificatifs d'identité.** À partir des adresses de courriel reçues, Chloé transmet séparément à chaque vérificateur, par courrier électronique, une copie de ses documents officiels d'identité permettant de vérifier la correspondance avec le triplet identifiant déclaré. Elle masque les informations personnelles qui ne sont pas nécessaires à cette vérification.
 
-La détermination de la fin de cette période doit reposer sur une référence temporelle commune et vérifiable. Un serveur de temps central peut fournir cette référence. En l’absence d’un tel serveur, un mécanisme décentralisé doit permettre d’établir une échéance commune, par exemple au moyen d’une référence temporelle publique, d’une séquence d’événements horodatés et validés collectivement, ou d'une autre référence distribuée tenant compte des divergences possibles entre horloges locales. Les seules horloges des appareils des participants ne suffisent pas à garantir une échéance commune.
+7. **Vérification humaine.** Chaque vérificateur examine les justificatifs reçus et vérifie :
+   - que Chloé est une personne réelle ;
+   - que le triplet identifiant déclaré correspond à celui figurant sur ses documents officiels ;
+   - qu'elle satisfait les conditions d'adhésion prévues par la Charte.
 
-### 3. Tirage au sort des vérificateurs
+   Ces vérifications sont réalisées hors des dépôts. Les documents d'identité ne sont pas transmis au dépôt de communauté et ne sont pas conservés par les vérificateurs après leur examen.
 
-Si les contrôles sont concluants, l’application tire au sort les vérificateurs parmi les membres de la communauté.
+8. **Dépôt des attestations.** Chaque vérificateur dépose dans le compte de Chloé une attestation signée indiquant le résultat de sa vérification. L'attestation ne contient aucune donnée personnelle ni copie de document d'identité. Le dépôt ne conserve que ces attestations comme trace de la vérification effectuée.
 
-Les paramètres retenus provisoirement dans ce scénario sont :
+9. **Décision d'admission.** L'admission est décidée à partir des attestations réunies. Lorsque suffisamment d'attestations ont été déposées, Chloé devient membre de la communauté. Le nombre exact d'attestations nécessaires et les règles applicables lorsque le délai fixé par la Charte arrive à son terme doivent être précisés dans les règles de fonctionnement de la communauté.
 
-- trois vérificateurs ;
-- un délai de dix jours pour effectuer la vérification et déposer une attestation.
+10. **Contrôle de la transition d'état.** Le vérificateur logiciel contrôle que les écritures proposées au dépôt sont conformes aux règles techniques et aux transitions d'état autorisées. Il vérifie notamment la validité des signatures et la présence des attestations requises par la règle d'admission. Ce contrôle technique ne se substitue pas à la vérification humaine de l'identité et des conditions d'adhésion.
 
-Ces paramètres sont fixés par la Charte et pourront donc être modifiés par une décision de la communauté.
+11. **Enregistrement de l'admission.** Lorsque les conditions d'admission sont réunies, le compte de Chloé est mis à jour dans le dépôt de communauté et son état devient `member`. Les attestations signées restent associées à son compte.
 
-Le tirage au sort doit être vérifiable et ne pas pouvoir être anticipé ou manipulé par un acteur. Il utilise à cette fin une graine publique imprévisible, par exemple une balise aléatoire publique ou un mécanisme d’engagements croisés entre plusieurs membres.
-
-Si la communauté ne compte pas suffisamment de membres pour désigner le nombre requis de vérificateurs, le fondateur assure la vérification.
-
-L’application enregistre le résultat du tirage et notifie les vérificateurs désignés. Cette notification leur est adressée lors de leur prochaine synchronisation avec le dépôt. Des rappels leur sont également adressés avant l’expiration du délai.
-
-### 4. Passage à l’état `under_verification` et transmission du triplet identifiant
-
-À la suite du tirage au sort, la candidature de Chloé passe de l’état `applied` à l’état `under_verification`.
-
-L'application enregistre dans le dépôt le début de cette période de vérification. L'échéance est calculée à partir de cette date, en appliquant la durée prévue par la Charte.
-
-L’application, depuis l’appareil de Chloé, génère ensuite automatiquement un message privé individuel à destination de chacun des vérificateurs désignés. Chaque message contient en clair le triplet identifiant que Chloé a déclaré lors de son inscription.
-
-Cette transmission présente les caractéristiques suivantes :
-
-- le message est envoyé depuis l’appareil de Chloé ;
-- il est adressé séparément à chaque vérificateur ;
-- son contenu est généré automatiquement par l’application à partir du triplet identifiant conservé sur l’appareil ;
-- Chloé ne peut ni modifier le contenu du message ni substituer un autre triplet identifiant ;
-- le triplet est transmis en clair dans le message privé, et non dans la notification de désignation ni dans le dépôt.
-
-Les vérificateurs reçoivent donc chacun le triplet identifiant déclaré par Chloé, en plus de la notification leur indiquant qu’ils ont été désignés pour examiner sa candidature.
-
-À partir de ce moment, Chloé peut échanger des messages privés avec les vérificateurs, conformément au scénario 27. Les vérificateurs lui communiquent par ce canal leurs adresses électroniques afin qu’elle puisse leur transmettre séparément les documents officiels nécessaires à la vérification de son identité.
-
-### 5. Vérification humaine de l’identité et des conditions d’admission
-
-Les vérificateurs procèdent à la vérification de l’identité de Chloé et des conditions d’admission prévues par la Charte.
-
-La vérification de l’identité repose sur la comparaison entre :
-
-- le triplet identifiant reçu de manière automatique par message privé depuis l’appareil de Chloé ;
-- les informations figurant sur les documents officiels d’identité transmis par Chloé.
-
-Pour permettre cette vérification, Chloé envoie séparément à chaque vérificateur, par courrier électronique, une copie des documents officiels nécessaires. Elle masque les informations personnelles qui ne sont pas nécessaires à la vérification.
-
-Le courrier électronique est le seul canal prévu pour la transmission de ces documents. Chloé les adresse directement à chaque vérificateur, sans les déposer dans le dépôt de la communauté.
-
-Aucune visioconférence ni autre modalité de vérification de l’identité n’est prévue dans ce scénario.
-
-Il n’est pas demandé aux vérificateurs de rechercher si Chloé dispose déjà d’un autre compte dans la communauté. Le contrôle automatisé du hashcode du triplet identifiant permet de vérifier ce point dans le cadre de la procédure ; une recherche humaine complémentaire serait pratiquement impossible.
-
-Après examen des documents, chaque vérificateur détruit les copies reçues. Il dépose ensuite dans le dépôt une attestation signée indiquant son avis favorable ou défavorable. Cette attestation ne contient aucune information personnelle concernant Chloé ni aucun document justificatif.
-
-### 6. Décision d’admission
-
-À l’expiration du délai fixé par la Charte, l’application examine les attestations déposées.
-
-L’admission est accordée si la majorité des vérificateurs qui se sont prononcés a rendu un avis favorable.
-
-Si aucun vérificateur ne s’est prononcé dans le délai imparti, la candidature est refusée.
-
-Les attestations signées permettent de vérifier les avis exprimés et de déterminer le résultat de la procédure.
-
-Le vérificateur de la forge recalcule le tirage au sort et recompte les attestations afin de vérifier que la transition d’état proposée est conforme aux règles de la procédure. Cette vérification technique ne se substitue pas à l'examen humain de la candidature.
-
-La transition d’état peut ensuite être autorisée par l’autorité de la communauté et intégrée au dépôt.
-
-Si la majorité requise est favorable, la candidature passe de l’état `under_verification` à l’état `member`.
-
-Le hashcode du triplet identifiant est alors conservé dans le dépôt, avec le pseudonyme et la clé publique de Chloé. Les documents officiels d’identité et les informations personnelles qu’ils contiennent ne sont pas conservés dans le dépôt.
-
-Si la majorité requise n’est pas favorable, ou si aucun vérificateur ne s’est prononcé dans le délai imparti, la candidature est refusée. Elle n’est pas conservée dans le dépôt comme candidature active. Chloé peut présenter une nouvelle candidature après un délai d’attente de 10 secondes.
-
-## Diagramme de déroulement
+## Diagramme de séquence Mermaid
 
 ```mermaid
-flowchart TD
-    A["Candidature appliquée<br/>État : applied"] --> B["Contrôles automatisés<br/>Humanité et unicité du pseudonyme"]
-    B --> C{"Contrôles concluants ?"}
-    C -- Non --> R["Refus<br/>Candidature non conservée"]
-    R --> R2["Nouvelle candidature possible<br/>après 10 secondes"]
+sequenceDiagram
+    actor Ch as Chloé
+    participant A as Application reteKuneAgi
+    participant D as Dépôt de communauté
+    participant V as Vérificateurs humains
+    participant S as Vérificateur logiciel
 
-    C -- Oui --> D["Calcul du hashcode<br/>du triplet identifiant"]
-    D --> E["Comparaison avec les hashcodes<br/>des membres et anciens membres<br/>en période de quarantaine"]
-    E --> F{"Hashcode déjà présent ?"}
-    F -- Oui --> R
-    F -- Non --> G["Tirage au sort des vérificateurs<br/>et notification de désignation"]
+    Ch->>A: Présente sa candidature
+    A->>D: Dépose la candidature (applied)
+    A->>A: Vérifie que Chloé est une personne réelle
 
-    G --> H["Passage à l'état<br/>under_verification<br/>Enregistrement du début du délai"]
-    H --> I["Depuis l'appareil de Chloé :<br/>envoi automatique d'un message privé<br/>individuel à chaque vérificateur<br/>Triplet en clair, contenu non modifiable"]
+    alt Contrôle d'humanité échoué
+        A-->>Ch: Refuse la candidature
+    else Contrôle d'humanité réussi
+        A->>D: Consulte les pseudonymes et hashcodes existants
+        A->>A: Vérifie la proposition A ou la proposition B
 
-    I --> J["Échanges de messages privés<br/>Chloé ↔ vérificateurs<br/>Communication des adresses email"]
-    J --> K["Chloé envoie séparément par email<br/>à chaque vérificateur les documents officiels<br/>avec masquage des informations inutiles"]
+        alt Aucune proposition satisfaite
+            A-->>Ch: Refuse la candidature
+        else Proposition A ou B satisfaite
+            A->>A: Tire au sort les vérificateurs
 
-    K --> L["Vérification humaine<br/>Comparaison avec le triplet reçu<br/>et contrôle des conditions d'admission"]
-    L --> M["Chaque vérificateur détruit<br/>les copies des documents reçus"]
-    M --> N["Dépôt d'une attestation signée<br/>favorable ou défavorable<br/>sans information personnelle"]
+            ref over Ch,V: Échanger le triplet identifiant et les adresses de courriel par messages privés — scénario 27b
 
-    N --> O["À l'échéance : examen<br/>des attestations déposées"]
-    O --> P{"Majorité des avis exprimés<br/>favorable ?"}
-    P -- Oui --> Q["Contrôle du tirage et du décompte<br/>par le vérificateur de la forge"]
-    P -- Non --> R
+            Ch->>V: Envoie les justificatifs par courrier électronique
+            V->>V: Vérifie l'identité et les conditions d'adhésion
+            V->>D: Dépose une attestation signée
 
-    O --> S{"Aucune attestation<br/>déposée dans le délai ?"}
-    S -- Oui --> R
-    S -- Non --> P
+            D->>S: Soumet les écritures au contrôle technique
+            S->>S: Vérifie signatures et transition d'état
 
-    Q --> T["Autorisation de la transition<br/>par l'autorité de la communauté"]
-    T --> U["État : member<br/>Enregistrement du hashcode,<br/>du pseudonyme et de la clé publique"]
+            alt Attestations suffisantes et contrôles conformes
+                S-->>D: Confirme la conformité technique
+                D->>D: Enregistre l'état member et les attestations
+                D-->>Ch: Confirme l'admission
+            else Conditions non réunies
+                D-->>Ch: N'enregistre pas l'admission
+            end
+        end
+    end
 ```
 
 ## Conclusion
 
-Ce scénario permet l’admission d’un candidat en mode robuste en combinant des contrôles automatisés d’unicité et une vérification humaine par des membres tirés au sort.
+L'admission robuste combine des contrôles automatiques et une vérification humaine. Les contrôles automatiques vérifient d'abord que le candidat est une personne réelle et que sa candidature correspond à l'une des deux situations prévues : l'admission d'un nouveau membre ou la reconnaissance d'une identité déjà enregistrée.
 
-Le triplet identifiant est transmis directement depuis l’appareil du candidat à chacun des vérificateurs, par message privé individuel généré automatiquement et dont le contenu ne peut pas être modifié par le candidat. Les documents officiels sont transmis séparément par courrier électronique aux vérificateurs, qui les détruisent après examen. Seules les attestations signées, dépourvues d’informations personnelles, sont conservées dans le dépôt.
+Les vérificateurs humains examinent ensuite les justificatifs d'identité et les conditions d'adhésion. Les échanges du triplet identifiant et des adresses de courriel entre Chloé et les vérificateurs s'effectuent par messages privés, conformément au scénario 27b. Les vérificateurs déposent ensuite des attestations signées, sans données personnelles, dans le compte de la personne concernée.
 
-L’application assure le déroulement technique de la procédure, tandis que la vérification de l’identité et des conditions d’admission demeure de la responsabilité des vérificateurs humains.
+Cette procédure sert également de base à la récupération d'une identité numérique après perte des clés (scénario 04b). Dans ce cas, la correspondance entre le pseudonyme et le hashcode du triplet identifiant permet de retrouver l'enregistrement existant et de faire vérifier l'identité de son titulaire.
 
-## Points restant à préciser
+## Références
 
-1. **Suppression locale du triplet identifiant** : le triplet est conservé temporairement sur l’appareil de Chloé jusqu’à son envoi automatique aux vérificateurs. Il reste à déterminer à quel moment l’application doit l’effacer localement : immédiatement après l’envoi des messages privés, après confirmation de leur réception, ou à un autre moment.
-2. **Preuve ou présomption d’humanité** : le mécanisme précis du contrôle automatisé reste à définir.
-3. **Référence temporelle commune** : le mécanisme technique permettant d’établir et de vérifier les échéances, notamment en l’absence de serveur de temps central, reste à spécifier.
-4. **Paramètres de la procédure** : le nombre de vérificateurs et le délai de vérification indiqués ici (trois vérificateurs et dix jours) sont des valeurs provisoires à confirmer dans la Charte.
-5. **Absence de vérificateurs disponibles** : le recours au fondateur est prévu lorsque la communauté ne compte pas suffisamment de membres, mais les modalités pratiques de cette situation restent à préciser.
+- [Présentation de reteKuneAgi](https://github.com/SergioArbarviro/NotesPubliques-amendedSergio/blob/880ef089b4a88b72b5c9c13dbbf431aec146b07e/kunereti/pr%C3%A9sentation_reteKuneAgi.md)
+- [rKA Analyse](https://github.com/SergioArbarviro/NotesPubliques-amendedSergio/blob/428988ae2dbd558f4513d05838727df945ba2e62/kunereti/Analyse/rKA%20Analyse.md)
+- [rKA Glossaire métier](https://github.com/SergioArbarviro/NotesPubliques-amendedSergio/blob/428988ae2dbd558f4513d05838727df945ba2e62/kunereti/Analyse/rKA%20Glossaire%20m%C3%A9tier.md)
+- Scénario 02 : Rejoindre une communauté.
+- Scénario 03a : Admettre un candidat en mode léger.
+- Scénario 01b : Fonder une communauté à partir d'une communauté existante.
+- Scénario 04b : Retrouver sa qualité de membre après la perte de ses clés lorsque l'admission est en mode robuste.
+- Scénario 27b : Échanger des messages privés entre candidat et vérificateurs.
