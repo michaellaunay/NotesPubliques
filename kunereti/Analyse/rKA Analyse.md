@@ -114,11 +114,17 @@ Le parcours nominal d'une proposition enchaîne les scénarios 8 (contribution),
 
 ## Cas d'utilisation 1 : Faire vivre la communauté
 
-### 1. **Fonder une communauté**
+### 1a. **Fonder une communauté à partir de rien**
 
 - **Acteur** : Driss, fondateur
 - **Scénario** : Driss fonde la communauté de la Coopérative des Tilleuls. Il crée le dépôt de communauté, et y dépose la Charte fondatrice, puis génère la clé racine, publie le dépôt sur deux forges et obtient le QR code qui permettra aux autres de rejoindre la communauté.
-- **Fiche** : rKA Scénario 01 Fonder une communauté
+- **Fiche** : rKA Scénario 01a Fonder une communauté à partir de rien
+
+### 1b. **Fonder une communauté à partir d’une communauté existante**
+
+- **Acteur** : Driss, fondateur
+- **Scénario** : Driss fonde une nouvelle communauté, à partir de la communauté de la Coopérative des Tilleuls. Il duplique le dépôt de communauté, et le modifie comme il le souhaite (par exemple en basculant le mode d’admission du mode léger au mode robuste, mais il peut aussi modifier tous les autres éléments du dépôt, comme la liste des membres, les groupes, etc.). Il génère ensuite la clé racine, publie le dépôt sur deux forges et obtient le QR code qui permettra aux autres de rejoindre la communauté. La nouvelle communauté ne peut pas modifier les contenus des groupes de la communauté d’origine. En revanche, un de ses membres peuvent dupliquer le dépôt d’un groupe de la communauté d’origine (Scénario 22), et constituer un nouveau groupe pour travailler dessus, issu de la nouvelle communauté.
+- **Fiche** : rKA Scénario 01b Fonder une communauté à partir d’une communauté existante
 
 ### 2. **Rejoindre une communauté**
 
@@ -134,8 +140,8 @@ Le parcours nominal d'une proposition enchaîne les scénarios 8 (contribution),
 
 ### 3b. **Admettre un candidat en mode robuste**
 
-- **Acteur** : Émile et Fatou, vérificateurs tirés au sort
-- **Scénario** : La candidature de Chloé déclenche le processus d’admission robuste hérité de KuneAgi. Lors du dépôt de candidature, le système vérifie que (1) Chloé est une personne réelle, (2) le pseudonyme choisi par Chloé n’est pas déjà utilisé par un membre,  et (3)  que le hashcode du triplet identifiant que Chloé a renseigné lors de son inscription est absent de la liste des hashcodes des triplets identifiants des membres existants ou ayant quitté la communauté depuis une durée inférieure à la durée de quarantaine. Des vérificateurs sont tirés au sort parmi les membres ; ils s'assurent, hors des dépôts, que le triplet identifiant qu’elle a fourni lors de son inscription correspond à celui de ses documents officiels d’identité et qu’elle satisfait les conditions pour être membre de la communauté, puis signent une attestation. Quand assez d'attestations sont réunies \[ou au terme de la durée fixée par la charte / *pas de solution identifiée pour fixer la fin du processus sans horloge*\], Chloé devient membre.
+- **Acteur** : Émile, Fatou et Gerhard, vérificateurs tirés au sort
+- **Scénario** : La candidature de Chloé déclenche le processus d’admission robuste hérité de KuneAgi. Lors du dépôt de candidature, le système examine d’abord si Chloé est une personne réelle, en suivant la même  procédure que celle utilisée dans le Scénario 03a. Si c’est le cas, le système examine si l’une ou l’autre des propositions suivantes (A ou B) est vraie. (Proposition A - cas du nouveau membre dans une communauté): (1) le pseudonyme choisi par Chloé n’est pas déjà utilisé par un membre,  et (2)  le hashcode du triplet identifiant que Chloé a renseigné lors de son inscription est absent de la liste des hashcodes des triplets identifiants des membres existants ou ayant quitté la communauté depuis une durée inférieure à la durée de quarantaine. (Proposition B - cas de la perte des clefs - scénario 04b, ou de la réplication d’une communauté existante - scénario 01b): toutes les informations suivantes sont présentes dans le même enregistrement de la liste des membres : (a) le pseudonyme de Chloé et (b) le hashcode du triplet identifiant que Chloé a renseigné lors de son inscription. Si la Proposition A ou la Proposition B est vraie, des vérificateurs sont tirés au sort parmi les membres (Émile, Fatou et Gerhard) ; ils s'assurent, hors des dépôts, que le triplet identifiant qu’elle a fourni lors de son inscription correspond à celui de ses documents officiels d’identité et qu’elle satisfait les conditions pour être membre de la communauté, puis signent une attestation. Quand assez d'attestations sont réunies \[ou au terme de la durée fixée par la charte / *pas de solution identifiée pour fixer la fin du processus sans horloge*\], Chloé devient membre. Les attestations signées sont alors enregistrées sur le dépôt de la communauté dans le compte de Chloé.
 - **Fiche** : rKA Scénario 03b Admettre un candidat en mode robuste
 
 ### 3c. **Admettre un candidat lorsque l’Annuaire Distribué est actif**
@@ -186,7 +192,7 @@ Le nouveau membre, ses membres “amont” et ses membres “aval”, exécutent
 ### 38a. **Quitter la communauté**
 
 - **Acteur** : Bob, membre
-- **Scénario** : Bob quitte la Coopérative des Tilleuls. Il confirme sa démission après un délai de réflexion \[au terme de la durée fixée par la charte / *lors de son deuxième passage sur l’interface de démission*\] ; sa clé est révoquée, il sort de ses groupes et ses jetons sont retirés. Ce qu'il a écrit reste attribué à son pseudonyme : un historique signé et copié ne s'efface pas. Une quarantaine l'empêche de revenir aussitôt sous une identité vierge et un nouveau pseudonyme.
+- **Scénario** : Bob quitte la Coopérative des Tilleuls. Il confirme sa démission après un délai de réflexion \[au terme de la durée fixée par la charte / *lors de son deuxième passage sur l’interface de démission*\] ; sa clé est révoquée, il sort de ses groupes et ses jetons sont retirés. Ce qu'il a écrit reste attribué à son pseudonyme : un historique signé et copié ne s'efface pas. En mode d’admission robuste, une quarantaine l'empêche de revenir aussitôt sous une identité vierge et un nouveau pseudonyme.
 - **Fiche** : rKA Scénario 38 Quitter la communauté
 
 ### 38b. **Quitter la communauté lorsque l’Annuaire Distribué est actif**
@@ -204,7 +210,7 @@ Le nouveau membre, ses membres “amont” et ses membres “aval”, exécutent
 
 Les membres “amont” et les membres “aval” du membre démissionnaire, exécutent les instructions reçues du système. 
 
-- **Fiche** : rKA Scénario 03c. Admettre un candidat lorsque l’Annuaire Distribué est actif
+- **Fiche** : rKA Scénario 38b. Quitter la communauté lorsque l’Annuaire Distribué est actif
 
 ### 39. **Gérer son profil**
 
