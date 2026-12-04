@@ -159,11 +159,17 @@ Le nouveau membre, ses membres “amont” et ses membres “aval”, exécutent
 
 - **Fiche** : rKA Scénario 03c. Admettre un candidat lorsque l’Annuaire Distribué est actif
 
-### 4. **Retrouver sa qualité de membre après la perte de ses clés**
+### 4a. **Retrouver sa qualité de membre après la perte de ses clés lorsque l’admission est en mode léger**
 
 - **Acteur** : Bob, membre
-- **Scénario** : Bob a perdu son téléphone et n'a pas conservé sa phrase de secours. Il n'existe pas de guichet « mot de passe oublié ». Dans le mode d’admission léger, il peut se réinscrire immédiatement, à condition d’utiliser un autre pseudonyme. Dans le mode d’admission robuste, il doit attendre que la quarantaine soit finie (cf. scénario 38 ci-dessous) pour se réinscrire. Dans les deux cas, il doit choisir un nouveau pseudonyme et la connexion avec son historique est perdue. 
-- **Fiche** : rKA Scénario 04 Retrouver sa qualité de membre après la perte de ses clés
+- **Scénario** : Bob a perdu son téléphone et n'a pas conservé sa phrase de secours. Il n'existe pas de guichet « mot de passe oublié ». Dans le mode d’admission léger, il peut se réinscrire immédiatement, à condition d’utiliser un autre pseudonyme, car il n’existe pas de manière d’empêcher une personne d’usurper son compte en utilisant son pseudonyme (qui est public). La connexion avec son historique est perdue. 
+- **Fiche** : rKA Scénario 04a Retrouver sa qualité de membre après la perte de ses clés lorsque l’admission est en mode léger
+
+### 4b. **Retrouver sa qualité de membre après la perte de ses clés lorsque l’admission est en mode robuste**
+
+- **Acteur** : Bob, membre
+- **Scénario** : Bob a perdu son téléphone et n'a pas conservé sa phrase de secours. Il n'existe pas de guichet « mot de passe oublié ». Dans le mode d’admission robuste, il déclare qu’il a perdu ses identifiants et entame une procédure de réinscription, en fournissant son pseudonyme et son triplet identifiant. L’application vérifie d’abord que le hashcode du triplet identifiant fourni par Bob lors de cette réinscription correspond à celui enregistré pour ce pseudonyme dans le dépôt de la communauté. Si ce n’est pas le cas, la procédure s’arrête et Bob peut réessayer après 10 secondes (il peut avoir fait une faute de frappe). Si les deux hashcodes correspondent, l’application poursuit la procédure et sélectionne aléatoirement des Vérificateurs, et la procédure du Scénario 03b (Admission en mode robuste) est reprise. Au terme de cette procédure, et en cas de succès de la vérification d’identité, les anciennes clefs de Bob sont révoquées, la date de leur révocation est enregistrée, et de nouvelles clefs sont générées. Bob retrouve l’intégralité de son compte et de son historique - mais ne peut plus lire les anciens messages qui lui étaient destinés et avaient été chiffrés par l’ancienne clef. Pour éviter les attaques par multiplication de fausses déclarations de perte de clefs, si la vérification d’identité de Bob échoue, il ne peut pas engager de procédure de réinscription avant une durée définie par la charte et dont la valeur par défaut est indiquée dans le glossaire.
+- **Fiche** : rKA Scénario 04b Retrouver sa qualité de membre après la perte de ses clés lorsque l’admission est en mode robuste
 
 ### 5. **Modifier la charte par un scrutin scellé**
 
