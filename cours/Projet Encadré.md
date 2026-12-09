@@ -274,7 +274,7 @@ La documentation de l'architecture logicielle est essentielle pour plusieurs rai
 
 ### 3.2.1 Nécessité du travail Collaboratif
 
-L'utilisation d'outils basés sur Markdown, comme Obsidian ou Markdown Memo détaillés plus loin, facilite grandement le travail collaboratif. Les fichiers Markdown sont des fichiers texte, ce qui signifie qu'ils peuvent être facilement partagés et modifiés par plusieurs personnes en même temps, sans risque de conflit.
+L'utilisation d'outils basés sur Markdown, comme [[Obsidian]] ou [[Foam]] détaillés plus loin, facilite grandement le travail collaboratif. Les fichiers Markdown sont des fichiers texte, ce qui signifie qu'ils peuvent être facilement partagés et modifiés par plusieurs personnes en même temps, sans risque de conflit.
 Voici les principaux avantages.
 
 ### 3.2.2 Intégration dans le code et cohérence de la documentation
@@ -305,16 +305,16 @@ La documentation de l'architecture logicielle est une étape essentielle dans le
 
 # 4 Outils pour documenter l'architecture
 
-Plusieurs outils peuvent être utilisés pour documenter l'architecture logicielle. Un choix populaire est Obsidian, qui est particulièrement utile pour écrire des notes et des journaux de conception en markdown. De plus, Visual Studio Code avec l'extension Markdown Memo peut également être utilisé pour ce faire. Pour l'instant ces outils ne remplacent pas l'utilisation de modélisateurs UML pour la vérification de la cohérence.
+Plusieurs outils peuvent être utilisés pour documenter l'architecture logicielle. Un choix populaire est Obsidian, qui est particulièrement utile pour écrire des notes et des journaux de conception en markdown. De plus, Visual Studio Code avec l'extension Foam (voir le cours [[Foam]]) peut également être utilisé pour ce faire. Pour l'instant ces outils ne remplacent pas l'utilisation de modélisateurs UML pour la vérification de la cohérence.
 Mais ils fournissent la visualisation des diagrammes de l'architecture.
 
-## 4.1 Insertion de diagrammes dans les notes d'Obsidian ou Markdown Memo pour la documentation de conception
+## 4.1 Insertion de diagrammes dans les notes d'Obsidian ou Foam pour la documentation de conception
 
-Les diagrammes sont un moyen précieux de visualiser et de comprendre l'architecture et la conception d'un système. Dans des outils comme Obsidian ou Markdown Memo, il est possible d'intégrer des diagrammes créés avec des outils tels que PlantUML, Mermaid ou Terrastruct/D2. Voici comment le faire :
+Les diagrammes sont un moyen précieux de visualiser et de comprendre l'architecture et la conception d'un système. Dans des outils comme Obsidian ou Foam, il est possible d'intégrer des diagrammes créés avec des outils tels que PlantUML, Mermaid ou Terrastruct/D2. Voici comment le faire :
 
 ### 4.1.1 Utilisation de PlantUML
 
-[PlantUML](https://www.plantuml.com/fr/) est un outil qui vous permet de créer des diagrammes UML à partir d'un langage de description textuelle. Pour intégrer un diagramme PlantUML dans Obsidian ou Markdown Memo, nous pouvons le faire comme suit :
+[PlantUML](https://www.plantuml.com/fr/) est un outil qui vous permet de créer des diagrammes UML à partir d'un langage de description textuelle. Pour intégrer un diagramme PlantUML dans Obsidian ou Foam, nous pouvons le faire comme suit :
 
 1. Installer l'extension PlantUML pour Visual Studio Code.
 2. Créons notre diagramme avec la syntaxe PlantUML dans un bloc de code de type plantuml. Par exemple (enlever l'échappement devant le bloc de code) :
@@ -379,7 +379,7 @@ La documentation d'un projet doit être facilement accessible et bien organisée
 
 Nous proposons d'inclure la documentation de l'architecture dans la structure de dépôt Git du projet, à côté de son code, pour cela il suffit de mettre toute cette architecture dans une arborescence spécifique.
 
-Nous utiliserons des outils comme Obsidian ou Markdown Memo pour Visual Code Studio pour documenter nos réflexions et choix, tout en notant que ces outils ne remplacent pas l'usage de modeleurs UML qui seul permet de vérifier la cohérence du model et de générer le code. Nous verrons comment incorporer des diagrammes UML et des sketchs d'interface avec Mermaid ou PlantUML directement dans le Markdown de notre documentation et de notre code.
+Nous utiliserons des outils comme Obsidian ou Foam pour Visual Studio Code pour documenter nos réflexions et choix, tout en notant que ces outils ne remplacent pas l'usage de modeleurs UML qui seul permet de vérifier la cohérence du model et de générer le code. Nous verrons comment incorporer des diagrammes UML et des sketchs d'interface avec Mermaid ou PlantUML directement dans le Markdown de notre documentation et de notre code.
 
 Nous suggérerons une structure pour nos dépôts git, qui comprendra :
 

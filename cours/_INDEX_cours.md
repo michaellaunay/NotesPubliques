@@ -14,7 +14,7 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-08-16
-date_modification: 2026-12-01
+date_modification: 2026-12-09
 confidentialite: publique
 publication:
   - notes-publiques
@@ -118,6 +118,7 @@ Index régénéré par `make index` — ne pas éditer à la main. Vue graphique
 ## Connaissances et outils
 
 - [[Excalidraw]] — Cours complet sur Excalidraw et son intégration dans Obsidian : dessin, fichiers Markdown Excalidraw, liens et transclusions, frames, bibliothèques, templates, export, OCR, automatisation avec ExcalidrawAutomate, IA, sécurité, performances et workflows de visual thinking.
+- [[Foam]] — Cours sur Foam, extension open source de VS Code qui transforme un dossier de fichiers Markdown en système de gestion des connaissances : wikilinks, rétroliens, graphe, tags, modèles, notes quotidiennes, requêtes, publication, comparaison avec Obsidian et usage sur un coffre OSIA.
 - [[git]] — Cours complet sur Git : modèle de données, workflow quotidien, branches, remotes, restauration, réécriture d'historique, worktrees, Git LFS, Git Xet/Hugging Face, sécurité, collaboration et administration.
 - [[Markdown]] — Cours complet sur Markdown : CommonMark, GitHub Flavored Markdown, extensions GitHub et Obsidian, portabilité, accessibilité, sécurité, mathématiques, diagrammes et automatisation.
 - [[Mermaid pour Obsidian]] — Cours complet sur Mermaid dans Obsidian : syntaxe, flowcharts, séquences, classes, états, ER, Gantt, GitGraph, mindmaps, graphiques récents, thèmes, accessibilité, liens internes, sécurité, compatibilité de versions et bonnes pratiques.
