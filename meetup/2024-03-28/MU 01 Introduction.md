@@ -30,7 +30,7 @@ metadata_verifiees: true
 - Aperçu historique et futur de l'IA dans le développement logiciel, incluant les prédictions de Yann LeCun.
 - Pourquoi ChatGpt ?
 - Pourquoi Markdown ?
-	- Obsidian / Markdown Memo
+	- [[Obsidian]] / [[Foam]]
 - Pourquoi Python ?
 	- Visual Code / JetBrain
 ![[robot_explaining_anatomy.png]]

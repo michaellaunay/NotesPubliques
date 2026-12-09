@@ -11,7 +11,7 @@ Le lecteur affiche les notes telles quelles : liens `[[wiki]]` navigables, diagr
 
 **Dans Obsidian** — clonez le dépôt et ouvrez-le comme coffre. C'est l'expérience complète : graphe, rétroliens, recherche.
 
-**Dans un éditeur** — l'extension *Markdown Memo* pour Visual Studio Code comprend les liens `[[wiki]]`.
+**Dans un éditeur** — l'extension *Foam* pour Visual Studio Code comprend les liens `[[wiki]]`, les rétroliens et le graphe (voir le cours [Foam](cours/Foam.md)).
 
 Comme ce dépôt est une copie partielle du dépôt principal, vous rencontrerez des liens vers des notes non publiées. Le lecteur en ligne les affiche en grisé plutôt qu'en lien mort.
 
