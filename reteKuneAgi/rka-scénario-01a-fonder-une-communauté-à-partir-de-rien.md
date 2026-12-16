@@ -65,7 +65,7 @@ sequenceDiagram
     participant C as Dépôt de communauté
     participant F as Forges
     D->>A: Crée la communauté (nom, langue, identifiant)
-    A->>A: Génère la clé racine et les clés de Driss
+    A->>A: Génère la paire de clefs racine et la paire de clefs de Driss
     A->>C: Crée la notice, les dossiers, le schéma
     D->>A: Dépose la Charte fondatrice et les paramètres quantitatifs
     A->>C: Copie les processus de base
