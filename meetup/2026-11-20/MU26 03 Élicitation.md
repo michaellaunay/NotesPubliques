@@ -1,7 +1,7 @@
 ---
 titre: MU26 03 Élicitation
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

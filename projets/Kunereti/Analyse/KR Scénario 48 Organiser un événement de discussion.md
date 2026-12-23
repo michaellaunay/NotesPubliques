@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 48 : Organiser un événement de discussion'
+titre: "KR Scénario 48 : Organiser un événement de discussion"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- messagerie
-- kuneagi
+  - genie-logiciel
+  - scenarios
+  - messagerie
+  - kuneagi
 resume: Scénario d'événement de discussion, en salle ou à distance, attaché à un contenu publié et ouvert aux non-membres.
 schema_version: 1
 uid: 01M7AQAB55B9WTC1P7511WMHGQ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Organiser un événement de discussion**
 

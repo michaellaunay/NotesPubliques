@@ -3,7 +3,7 @@ titre: MU26 08 Sketchs
 aliases:
   - MU26 Croquis d'écrans
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

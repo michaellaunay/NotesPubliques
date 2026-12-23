@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 15 : Rejoindre ou quitter un groupe de travail'
+titre: "KR Scénario 15 : Rejoindre ou quitter un groupe de travail"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- workflow
-- kuneagi
+  - genie-logiciel
+  - scenarios
+  - workflow
+  - kuneagi
 resume: Scénario d'entrée dans un groupe de travail limité à douze participants, avec liste d'attente, et de départ d'un participant.
 schema_version: 1
 uid: 01M7AK88XB9GBKHSX6JC8DFNSM
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Rejoindre ou quitter un groupe de travail**
 

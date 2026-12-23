@@ -1,31 +1,31 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
 titre: KR Analyse
 type: document
 themes:
-- genie-logiciel
-- analyse
-- 2tup
-- scenarios
-- democratie
-- decentralisation
-- kuneagi
-resume: 'Analyse de Kunereti selon la phase d''analyse de la méthode 2TUP : acteurs, six cas d''utilisation, liste des 51 scénarios concrets, points que leur écriture a fait apparaître et apports des documents historiques de KuneAgi et de Nova-Ideo.'
+  - genie-logiciel
+  - analyse
+  - 2tup
+  - scenarios
+  - democratie
+  - decentralisation
+  - kuneagi
+resume: "Analyse de Kunereti selon la phase d'analyse de la méthode 2TUP : acteurs, six cas d'utilisation, liste des 51 scénarios concrets, points que leur écriture a fait apparaître et apports des documents historiques de KuneAgi et de Nova-Ideo."
 schema_version: 1
 uid: 01M7AK8G1JW85N21V6DZH8QJDQ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-20
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # Remarque générale
 

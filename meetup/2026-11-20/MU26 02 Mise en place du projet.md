@@ -1,7 +1,7 @@
 ---
 titre: MU26 02 Mise en place du projet
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

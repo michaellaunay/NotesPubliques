@@ -4,7 +4,7 @@ aliases:
   - Projet de modélisation UML en master
   - Du cahier des charges à la modélisation
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

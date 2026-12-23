@@ -3,7 +3,7 @@ schema_version: 1
 uid: 01M02JG1WDCM0ACCS85RDXPHKB
 titre: Comment répondre à la loi Duplomb
 type: reflexion
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - communication

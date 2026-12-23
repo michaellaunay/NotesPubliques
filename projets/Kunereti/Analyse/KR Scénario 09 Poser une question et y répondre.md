@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 09 : Poser une question et y répondre'
+titre: "KR Scénario 09 : Poser une question et y répondre"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- kuneagi
-resume: 'Scénario de question à la communauté : choix de réponse proposés, réponses argumentées et réponses libres classées par soutien.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - kuneagi
+resume: "Scénario de question à la communauté : choix de réponse proposés, réponses argumentées et réponses libres classées par soutien."
 schema_version: 1
 uid: 01M7AK88WDA7GFMNSC8CZY7SMD
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Poser une question et y répondre**
 

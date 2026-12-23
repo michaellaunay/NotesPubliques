@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 30 : Soutenir ou rejeter une proposition'
+titre: "KR Scénario 30 : Soutenir ou rejeter une proposition"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- kuneagi
-resume: 'Scénario des jetons de soutien et d''opposition : sept jetons par membre, arbitrage quand ils sont tous posés, historique des déplacements.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - kuneagi
+resume: "Scénario des jetons de soutien et d'opposition : sept jetons par membre, arbitrage quand ils sont tous posés, historique des déplacements."
 schema_version: 1
 uid: 01M7AK88ZQ1MS857NVZ2JF3V20
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Soutenir ou rejeter une proposition**
 

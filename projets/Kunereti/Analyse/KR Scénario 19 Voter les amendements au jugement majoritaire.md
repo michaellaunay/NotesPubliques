@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 19 : Voter les amendements au jugement majoritaire'
+titre: "KR Scénario 19 : Voter les amendements au jugement majoritaire"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- cryptographie
-- kuneagi
-resume: 'Scénario de vote : à l''échéance de l''itération, les amendements concurrents sont mis au vote contre le texte d''origine, chaque participant attribuant une mention parmi sept.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - cryptographie
+  - kuneagi
+resume: "Scénario de vote : à l'échéance de l'itération, les amendements concurrents sont mis au vote contre le texte d'origine, chaque participant attribuant une mention parmi sept."
 schema_version: 1
 uid: 01M7AK88XZ4984XG3ZH9R0CX6M
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Voter les amendements au jugement majoritaire**
 

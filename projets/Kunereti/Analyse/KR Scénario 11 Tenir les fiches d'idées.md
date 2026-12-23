@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 11 : Tenir les fiches d''idées'
+titre: "KR Scénario 11 : Tenir les fiches d'idées"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- agents-ia
-- llm
-- kuneagi
-resume: 'Scénario du pipeline d''idées tenu par l''agent curateur : extraction avec citations, dédoublonnage, liaison aux propositions et signalement des idées mûres.'
+  - genie-logiciel
+  - scenarios
+  - agents-ia
+  - llm
+  - kuneagi
+resume: "Scénario du pipeline d'idées tenu par l'agent curateur : extraction avec citations, dédoublonnage, liaison aux propositions et signalement des idées mûres."
 schema_version: 1
 uid: 01M7AK88WQ32SSQERDCDEQ0T43
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Tenir les fiches d'idées**
 

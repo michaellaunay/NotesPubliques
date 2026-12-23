@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 26 : Synthétiser un fil de discussion'
+titre: "KR Scénario 26 : Synthétiser un fil de discussion"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- agents-ia
-- llm
-- kuneagi
-resume: 'Scénario de synthèse d''un long fil par un agent : positions en présence et points non couverts par un amendement, sans recommandation de vote.'
+  - genie-logiciel
+  - scenarios
+  - agents-ia
+  - llm
+  - kuneagi
+resume: "Scénario de synthèse d'un long fil par un agent : positions en présence et points non couverts par un amendement, sans recommandation de vote."
 schema_version: 1
 uid: 01M7AK88Z35DWBPCRAYKAM1GXP
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-20
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Synthétiser un fil de discussion**
 

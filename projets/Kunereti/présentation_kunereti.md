@@ -1,27 +1,27 @@
 ---
 titre: Kunereti, l'innovation participative répartie
 aliases:
-- Présentation de Kunereti
-- Présentation de KuneAgi V2
+  - Présentation de Kunereti
+  - Présentation de KuneAgi V2
 type: reflexion
-statut: brouillon
+statut: actif
 para: projet
 domaines:
-- communication
+  - communication
 themes:
-- informatique
-- democratie
-- kuneagi
-- nova-ideo
-- decentralisation
-- git
-- markdown
-- obsidian
-- agents-ia
-- llm
-resume: 'Article d''anticipation autonome : Kunereti (ex-KuneAgi V2) raconté comme s''il fonctionnait, sans serveur central. Avant-propos sur l''origine (thèse de 2013, Nova-Ideo, article de 2017, Biblioteko, OSIA), article en six sections avec quatorze croquis d''écrans mobile et PC, fonctionnement interne (dépôts, fichiers signés, processus déclaratifs, votes, agents d''IA), limites, glossaire et références.'
+  - informatique
+  - democratie
+  - kuneagi
+  - nova-ideo
+  - decentralisation
+  - git
+  - markdown
+  - obsidian
+  - agents-ia
+  - llm
+resume: "Article d'anticipation autonome : Kunereti (ex-KuneAgi V2) raconté comme s'il fonctionnait, sans serveur central. Avant-propos sur l'origine (thèse de 2013, Nova-Ideo, article de 2017, Biblioteko, OSIA), article en six sections avec quatorze croquis d'écrans mobile et PC, fonctionnement interne (dépôts, fichiers signés, processus déclaratifs, votes, agents d'IA), limites, glossaire et références."
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 maturite: exploree
 confidentialite: publique
 rag: true
@@ -30,9 +30,9 @@ uid: 01M76CMTXC7WYQ4PAQW3H2YBKT
 date_creation: 2026-11-11
 langue: fr
 publication:
-- notes-publiques
+  - notes-publiques
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # Kunereti, l'innovation participative répartie
 

@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 50 : Consulter les statistiques des soutiens'
+titre: "KR Scénario 50 : Consulter les statistiques des soutiens"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- metadonnees
-- kuneagi
-resume: 'Scénario de consultation des statistiques : évolution des soutiens dans le temps, saisonnalité, participation aux scrutins, échéances à venir, toutes calculées localement à partir des fichiers.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - metadonnees
+  - kuneagi
+resume: "Scénario de consultation des statistiques : évolution des soutiens dans le temps, saisonnalité, participation aux scrutins, échéances à venir, toutes calculées localement à partir des fichiers."
 schema_version: 1
 uid: 01M7AQAB5GH6XVNWQ0F2K72H4E
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Consulter les statistiques des soutiens**
 

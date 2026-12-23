@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 31 : Rendre l''avis du comité de pilotage'
+titre: "KR Scénario 31 : Rendre l'avis du comité de pilotage"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- democratie
-- kuneagi
-resume: 'Scénario d''examen d''une proposition par le comité de pilotage : tri sur l''historique des soutiens, avis en feu tricolore signé par le comité, restitution des jetons.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - democratie
+  - kuneagi
+resume: "Scénario d'examen d'une proposition par le comité de pilotage : tri sur l'historique des soutiens, avis en feu tricolore signé par le comité, restitution des jetons."
 schema_version: 1
 uid: 01M7AK88ZVYJMN8ZFVR00F1BG6
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Rendre l'avis du comité de pilotage**
 

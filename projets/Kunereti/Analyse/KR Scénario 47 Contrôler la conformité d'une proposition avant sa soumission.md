@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 47 : Contrôler la conformité d''une proposition avant sa soumission'
+titre: "KR Scénario 47 : Contrôler la conformité d'une proposition avant sa soumission"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- workflow
-- kuneagi
-resume: 'Scénario de contrôle avant soumission à la communauté : des membres tirés au sort vérifient la conformité aux principes de la communauté et l''attribution des reprises, refus obligatoirement motivé.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - workflow
+  - kuneagi
+resume: "Scénario de contrôle avant soumission à la communauté : des membres tirés au sort vérifient la conformité aux principes de la communauté et l'attribution des reprises, refus obligatoirement motivé."
 schema_version: 1
 uid: 01M7AQAB50HJZ6CZHWQF6JSKRG
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Contrôler la conformité d'une proposition avant sa soumission**
 

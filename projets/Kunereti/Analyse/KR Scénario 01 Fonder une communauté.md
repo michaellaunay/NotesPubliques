@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 01 : Fonder une communauté'
+titre: "KR Scénario 01 : Fonder une communauté"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- git
-- kuneagi
-resume: 'Scénario de fondation d''une communauté Kunereti : dépôt de communauté, clé racine, charte, miroirs et QR code d''invitation.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - git
+  - kuneagi
+resume: "Scénario de fondation d'une communauté Kunereti : dépôt de communauté, clé racine, charte, miroirs et QR code d'invitation."
 schema_version: 1
 uid: 01M7AK88V624B0NX0479PT4V1R
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Fonder une communauté**
 

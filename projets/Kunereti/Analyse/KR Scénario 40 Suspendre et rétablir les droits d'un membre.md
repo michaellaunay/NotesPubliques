@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 40 : Suspendre et rétablir les droits d''un membre'
+titre: "KR Scénario 40 : Suspendre et rétablir les droits d'un membre"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- workflow
-- kuneagi
-resume: 'Scénario des droits conditionnels : une communauté peut lier le droit de vote à une condition (cotisation, part sociale) ou le suspendre par sanction ; la suspension et le rétablissement sont des actes signés par un rôle élu.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - workflow
+  - kuneagi
+resume: "Scénario des droits conditionnels : une communauté peut lier le droit de vote à une condition (cotisation, part sociale) ou le suspendre par sanction ; la suspension et le rétablissement sont des actes signés par un rôle élu."
 schema_version: 1
 uid: 01M7AQA2ETRQ67FM5DN22GMFVZ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Suspendre et rétablir les droits d'un membre**
 

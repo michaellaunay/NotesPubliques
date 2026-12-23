@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 44 : Admettre ou exclure un participant par un vote du groupe'
+titre: "KR Scénario 44 : Admettre ou exclure un participant par un vote du groupe"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- democratie
-- kuneagi
-resume: 'Scénario du contrôle de composition d''un groupe : vote d''admission d''un candidat, vote d''exclusion d''un participant, majorité des oui, durée de validité de la décision.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - democratie
+  - kuneagi
+resume: "Scénario du contrôle de composition d'un groupe : vote d'admission d'un candidat, vote d'exclusion d'un participant, majorité des oui, durée de validité de la décision."
 schema_version: 1
 uid: 01M7AQA2FD3HRMGW30S9CNEA6K
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Admettre ou exclure un participant par un vote du groupe**
 

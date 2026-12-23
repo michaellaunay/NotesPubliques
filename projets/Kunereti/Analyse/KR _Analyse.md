@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
 titre: Index de l'analyse de Kunereti
 type: index
 themes:
-- genie-logiciel
-- analyse
-- scenarios
-- kuneagi
-resume: 'Index des documents d''analyse de Kunereti : analyse, glossaire métier et 51 scénarios.'
+  - genie-logiciel
+  - analyse
+  - scenarios
+  - kuneagi
+resume: "Index des documents d'analyse de Kunereti : analyse, glossaire métier et 51 scénarios."
 schema_version: 1
 uid: 01M7AK8G1Q5Q4J0KD5XTWNWH92
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 [[KR Analyse]]
 [[KR Glossaire métier]]

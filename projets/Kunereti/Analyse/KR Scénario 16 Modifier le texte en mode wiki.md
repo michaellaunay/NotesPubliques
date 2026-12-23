@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 16 : Modifier le texte en mode wiki'
+titre: "KR Scénario 16 : Modifier le texte en mode wiki"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- git
-- markdown
-- kuneagi
-resume: 'Scénario de co-écriture en mode wiki : chaque modification enregistrée produit une nouvelle version, sans validation préalable.'
+  - genie-logiciel
+  - scenarios
+  - git
+  - markdown
+  - kuneagi
+resume: "Scénario de co-écriture en mode wiki : chaque modification enregistrée produit une nouvelle version, sans validation préalable."
 schema_version: 1
 uid: 01M7AK88XG7C36HJKK7VJD57RM
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Modifier le texte en mode wiki**
 

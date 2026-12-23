@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 02 : Rejoindre une communauté'
+titre: "KR Scénario 02 : Rejoindre une communauté"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- cryptographie
-- kuneagi
-resume: 'Scénario d''entrée dans une communauté Kunereti : scan du QR code, vérification de la clé racine, création des clés et dépôt de la candidature.'
+  - genie-logiciel
+  - scenarios
+  - cryptographie
+  - kuneagi
+resume: "Scénario d'entrée dans une communauté Kunereti : scan du QR code, vérification de la clé racine, création des clés et dépôt de la candidature."
 schema_version: 1
 uid: 01M7AK88VB6361YB6VX9252C6Y
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Rejoindre une communauté**
 

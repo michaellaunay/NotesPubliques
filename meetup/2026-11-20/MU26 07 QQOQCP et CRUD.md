@@ -3,7 +3,7 @@ titre: MU26 07 QQOQCP et CRUD
 aliases:
   - QQOCP et CRUD
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

@@ -1,7 +1,7 @@
 ---
 titre: MU26 01 Sujet et cahier des charges
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

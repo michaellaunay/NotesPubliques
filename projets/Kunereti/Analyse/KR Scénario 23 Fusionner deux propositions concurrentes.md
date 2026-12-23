@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 23 : Fusionner deux propositions concurrentes'
+titre: "KR Scénario 23 : Fusionner deux propositions concurrentes"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- git
-- kuneagi
-resume: 'Scénario de fusion de deux propositions issues d''un ancêtre commun : un troisième groupe en tire un texte unique, soumis à son tour aux itérations.'
+  - genie-logiciel
+  - scenarios
+  - git
+  - kuneagi
+resume: "Scénario de fusion de deux propositions issues d'un ancêtre commun : un troisième groupe en tire un texte unique, soumis à son tour aux itérations."
 schema_version: 1
 uid: 01M7AK88YNJK7F7EP5SYW8CN9N
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Fusionner deux propositions concurrentes**
 

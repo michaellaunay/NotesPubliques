@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 29 : Traduire une proposition'
+titre: "KR Scénario 29 : Traduire une proposition"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- traduction
-- agents-ia
-- kuneagi
-resume: 'Scénario de traduction d''une proposition par un agent : fichiers dérivés par langue, liés à l''empreinte du texte source, sans valeur officielle.'
+  - genie-logiciel
+  - scenarios
+  - traduction
+  - agents-ia
+  - kuneagi
+resume: "Scénario de traduction d'une proposition par un agent : fichiers dérivés par langue, liés à l'empreinte du texte source, sans valeur officielle."
 schema_version: 1
 uid: 01M7AK88ZJRR016T5Q0910S812
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-20
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Traduire une proposition**
 

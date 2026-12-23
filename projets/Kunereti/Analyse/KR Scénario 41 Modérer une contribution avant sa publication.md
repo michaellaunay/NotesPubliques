@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 41 : Modérer une contribution avant sa publication'
+titre: "KR Scénario 41 : Modérer une contribution avant sa publication"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- securite
-- kuneagi
-resume: 'Scénario de modération a priori, option de la charte : toute nouvelle contribution est soumise à trois membres tirés au sort, qui ne jugent que la forme ; approbation tacite à l''échéance, refus obligatoirement motivé.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - securite
+  - kuneagi
+resume: "Scénario de modération a priori, option de la charte : toute nouvelle contribution est soumise à trois membres tirés au sort, qui ne jugent que la forme ; approbation tacite à l'échéance, refus obligatoirement motivé."
 schema_version: 1
 uid: 01M7AQA2EZ736FMCSJQVGKEKK7
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Modérer une contribution avant sa publication**
 

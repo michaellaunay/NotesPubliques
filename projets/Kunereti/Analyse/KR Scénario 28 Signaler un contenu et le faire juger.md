@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 28 : Signaler un contenu et le faire juger'
+titre: "KR Scénario 28 : Signaler un contenu et le faire juger"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- securite
-- kuneagi
-resume: 'Scénario de modération : signalement par un membre ou par l''agent veilleur, jury tiré au sort, décision signée de maintenir ou de masquer.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - securite
+  - kuneagi
+resume: "Scénario de modération : signalement par un membre ou par l'agent veilleur, jury tiré au sort, décision signée de maintenir ou de masquer."
 schema_version: 1
 uid: 01M7AK88ZDDD7E7M6M936M36NY
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Signaler un contenu et le faire juger**
 

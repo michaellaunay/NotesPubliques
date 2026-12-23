@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 17 : Modifier le texte en mode avec validation'
+titre: "KR Scénario 17 : Modifier le texte en mode avec validation"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- workflow
-- kuneagi
-resume: 'Scénario de co-écriture en mode avec validation : une modification à la fois par section, acceptée, refusée ou corrigée par un autre participant.'
+  - genie-logiciel
+  - scenarios
+  - workflow
+  - kuneagi
+resume: "Scénario de co-écriture en mode avec validation : une modification à la fois par section, acceptée, refusée ou corrigée par un autre participant."
 schema_version: 1
 uid: 01M7AK88XNM4QAXY1CXNWAJQZ3
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Modifier le texte en mode avec validation**
 

@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 24 : Discuter d''un contenu'
+titre: "KR Scénario 24 : Discuter d'un contenu"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- messagerie
-- kuneagi
-resume: 'Scénario de discussion : un message est un fichier signé qui cite l''objet dont il parle, et un fil est l''ensemble des messages qui citent le même objet.'
+  - genie-logiciel
+  - scenarios
+  - messagerie
+  - kuneagi
+resume: "Scénario de discussion : un message est un fichier signé qui cite l'objet dont il parle, et un fil est l'ensemble des messages qui citent le même objet."
 schema_version: 1
 uid: 01M7AK88YTJ8FM1SMDK3AP7706
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Discuter d'un contenu**
 

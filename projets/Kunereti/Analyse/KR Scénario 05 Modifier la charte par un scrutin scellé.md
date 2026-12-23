@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 05 : Modifier la charte par un scrutin scellé'
+titre: "KR Scénario 05 : Modifier la charte par un scrutin scellé"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- democratie
-- kuneagi
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - democratie
+  - kuneagi
 resume: Scénario de modification de la charte de la communauté par un scrutin dont les bulletins restent scellés jusqu'à la clôture.
 schema_version: 1
 uid: 01M7AK88VSB08MEVKZHW6KZ0QQ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Modifier la charte par un scrutin scellé**
 

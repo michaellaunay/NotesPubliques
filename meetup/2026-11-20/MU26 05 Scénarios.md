@@ -1,7 +1,7 @@
 ---
 titre: MU26 05 Scénarios
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

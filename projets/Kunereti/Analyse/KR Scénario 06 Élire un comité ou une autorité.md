@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 06 : Élire un comité ou une autorité'
+titre: "KR Scénario 06 : Élire un comité ou une autorité"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- democratie
-- kuneagi
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - democratie
+  - kuneagi
 resume: Scénario de désignation par scrutin d'un rôle (autorité, examinateur, membre du comité de pilotage) inscrit dans les fiches de membres, et de sa révocation.
 schema_version: 1
 uid: 01M7AK88VYXZCSYTJ8FHXMJ798
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-20
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Élire un comité ou une autorité**
 

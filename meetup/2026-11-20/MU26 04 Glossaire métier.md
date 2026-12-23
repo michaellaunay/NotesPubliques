@@ -1,7 +1,7 @@
 ---
 titre: MU26 04 Glossaire métier
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

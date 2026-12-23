@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 32 : Travailler hors ligne et échanger sans forge'
+titre: "KR Scénario 32 : Travailler hors ligne et échanger sans forge"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- git
-- decentralisation
-- kuneagi
-resume: 'Scénario de repli sans réseau ni forge : travail hors ligne, puis échange d''un lot de modifications signées par clé USB ou par tout autre canal.'
+  - genie-logiciel
+  - scenarios
+  - git
+  - decentralisation
+  - kuneagi
+resume: "Scénario de repli sans réseau ni forge : travail hors ligne, puis échange d'un lot de modifications signées par clé USB ou par tout autre canal."
 schema_version: 1
 uid: 01M7AK8900P67D4YG9A02F6658
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Travailler hors ligne et échanger sans forge**
 

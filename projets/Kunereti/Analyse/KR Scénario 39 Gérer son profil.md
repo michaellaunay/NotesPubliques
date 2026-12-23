@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 39 : Gérer son profil'
+titre: "KR Scénario 39 : Gérer son profil"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- metadonnees
-- kuneagi
-resume: 'Scénario de gestion du profil : ce que les autres membres voient (pseudonyme, présentation, avatar, langues, rôles), ce qui reste sur l''appareil, et la levée volontaire du pseudonymat.'
+  - genie-logiciel
+  - scenarios
+  - metadonnees
+  - kuneagi
+resume: "Scénario de gestion du profil : ce que les autres membres voient (pseudonyme, présentation, avatar, langues, rôles), ce qui reste sur l'appareil, et la levée volontaire du pseudonymat."
 schema_version: 1
 uid: 01M7AQA2EP8TJSD9TF8NF7XX63
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Gérer son profil**
 

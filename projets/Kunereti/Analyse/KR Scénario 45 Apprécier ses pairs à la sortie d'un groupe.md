@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 45 : Apprécier ses pairs à la sortie d''un groupe'
+titre: "KR Scénario 45 : Apprécier ses pairs à la sortie d'un groupe"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- kuneagi
-resume: 'Scénario de la note de comportement coopératif : appréciation réciproque à la sortie d''un groupe (+1, 0, −1), oubli progressif, calcul rejouable par chacun ; option de la communauté.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - kuneagi
+resume: "Scénario de la note de comportement coopératif : appréciation réciproque à la sortie d'un groupe (+1, 0, −1), oubli progressif, calcul rejouable par chacun ; option de la communauté."
 schema_version: 1
 uid: 01M7AQAB4QERR45RP8RMD2BG4W
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Apprécier ses pairs à la sortie d'un groupe**
 

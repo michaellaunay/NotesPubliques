@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 20 : Dépouiller le scrutin et produire la nouvelle version'
+titre: "KR Scénario 20 : Dépouiller le scrutin et produire la nouvelle version"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- cryptographie
-- kuneagi
-resume: 'Scénario de clôture et de dépouillement : liste des bulletins figée, calcul déterministe rejouable par chacun, résultat co-signé, fusion des amendements retenus.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - cryptographie
+  - kuneagi
+resume: "Scénario de clôture et de dépouillement : liste des bulletins figée, calcul déterministe rejouable par chacun, résultat co-signé, fusion des amendements retenus."
 schema_version: 1
 uid: 01M7AK88Y3ZXSH5VM2559P6BY2
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Dépouiller le scrutin et produire la nouvelle version**
 

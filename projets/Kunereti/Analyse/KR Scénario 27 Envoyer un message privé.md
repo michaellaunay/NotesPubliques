@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 27 : Envoyer un message privé'
+titre: "KR Scénario 27 : Envoyer un message privé"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- messagerie
-- cryptographie
-- kuneagi
-resume: 'Scénario de message privé : chiffrement pour les clés publiques des destinataires, dépôt dans un dépôt partagé qui n''en révèle que l''existence et la taille.'
+  - genie-logiciel
+  - scenarios
+  - messagerie
+  - cryptographie
+  - kuneagi
+resume: "Scénario de message privé : chiffrement pour les clés publiques des destinataires, dépôt dans un dépôt partagé qui n'en révèle que l'existence et la taille."
 schema_version: 1
 uid: 01M7AK88Z8GE2TGWV3T2XC99NE
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Envoyer un message privé**
 

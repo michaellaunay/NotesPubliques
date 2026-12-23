@@ -3,7 +3,7 @@ titre: MU26 06 Tableau de suivi glossaire-scénarios
 aliases:
   - Matrice de traçabilité glossaire-scénarios
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

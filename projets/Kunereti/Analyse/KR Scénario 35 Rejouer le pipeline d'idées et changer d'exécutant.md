@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 35 : Rejouer le pipeline d''idées et changer d''exécutant'
+titre: "KR Scénario 35 : Rejouer le pipeline d'idées et changer d'exécutant"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- agents-ia
-- gouvernance
-- kuneagi
-resume: 'Scénario de contrôle des agents : un membre rejoue le pipeline d''idées chez lui, publie l''écart constaté, et la communauté vote le changement d''exécutant ou de modèle.'
+  - genie-logiciel
+  - scenarios
+  - agents-ia
+  - gouvernance
+  - kuneagi
+resume: "Scénario de contrôle des agents : un membre rejoue le pipeline d'idées chez lui, publie l'écart constaté, et la communauté vote le changement d'exécutant ou de modèle."
 schema_version: 1
 uid: 01M7AK890F34DH4449M1BDK6WA
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Rejouer le pipeline d'idées et changer d'exécutant**
 

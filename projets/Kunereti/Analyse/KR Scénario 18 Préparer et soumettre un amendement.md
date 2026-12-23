@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 18 : Préparer et soumettre un amendement'
+titre: "KR Scénario 18 : Préparer et soumettre un amendement"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- agents-ia
-- git
-- kuneagi
-resume: 'Scénario de préparation d''un amendement : modifications faites dans sa copie, regroupement par intention avec l''aide d''un assistant local, justification et signature par l''auteur.'
+  - genie-logiciel
+  - scenarios
+  - agents-ia
+  - git
+  - kuneagi
+resume: "Scénario de préparation d'un amendement : modifications faites dans sa copie, regroupement par intention avec l'aide d'un assistant local, justification et signature par l'auteur."
 schema_version: 1
 uid: 01M7AK88XTVH4ZZWD4AHW8EVEZ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Préparer et soumettre un amendement**
 

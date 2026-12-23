@@ -1,32 +1,32 @@
 ---
-titre: 'Kunereti : délibération répartie sur Git, Markdown et frontmatter'
+titre: "Kunereti : délibération répartie sur Git, Markdown et frontmatter"
 aliases:
-- Kunereti
-- KuneAgiV2
-- KuneAgi V2
-- Nova-Ideo réparti
+  - Kunereti
+  - KuneAgiV2
+  - KuneAgi V2
+  - Nova-Ideo réparti
 type: reflexion
-statut: brouillon
+statut: actif
 para: projet
 domaines:
-- recherche
+  - recherche
 themes:
-- informatique
-- architecture-logicielle
-- decentralisation
-- git
-- markdown
-- metadonnees
-- workflow
-- democratie
-- kuneagi
-- nova-ideo
-- obsidian
-- agents-ia
-- llm
-resume: 'Projet Kunereti (ex-KuneAgi V2) : refaire KuneAgi (Nova-Ideo) sans serveur central en fusionnant Biblioteko V2 et Obsidian OSIA. Un dépôt Git par groupe de travail, un dépôt de communauté qui les recense, brouillons dans des forks, messagerie, amendements et votes sous forme de fichiers Markdown signés dont le frontmatter porte l''état, workflows déclaratifs, et boîte à idées entièrement tenue par des agents LLM.'
+  - informatique
+  - architecture-logicielle
+  - decentralisation
+  - git
+  - markdown
+  - metadonnees
+  - workflow
+  - democratie
+  - kuneagi
+  - nova-ideo
+  - obsidian
+  - agents-ia
+  - llm
+resume: "Projet Kunereti (ex-KuneAgi V2) : refaire KuneAgi (Nova-Ideo) sans serveur central en fusionnant Biblioteko V2 et Obsidian OSIA. Un dépôt Git par groupe de travail, un dépôt de communauté qui les recense, brouillons dans des forks, messagerie, amendements et votes sous forme de fichiers Markdown signés dont le frontmatter porte l'état, workflows déclaratifs, et boîte à idées entièrement tenue par des agents LLM."
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 maturite: exploree
 confidentialite: publique
 rag: true
@@ -35,9 +35,9 @@ uid: 01M769YSH88WZK5QEFP5AWZHAA
 date_creation: 2026-11-11
 langue: fr
 publication:
-- notes-publiques
+  - notes-publiques
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # Kunereti : délibération répartie sur Git, Markdown et frontmatter
 

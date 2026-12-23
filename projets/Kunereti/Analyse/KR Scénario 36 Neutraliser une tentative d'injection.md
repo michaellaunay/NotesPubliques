@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 36 : Neutraliser une tentative d''injection'
+titre: "KR Scénario 36 : Neutraliser une tentative d'injection"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- securite
-- agents-ia
-- kuneagi
-resume: 'Scénario d''erreur : une contribution contient des instructions destinées à l''agent curateur ; l''agent la traite comme une donnée, la signale, et le vérificateur borne ses écritures.'
+  - genie-logiciel
+  - scenarios
+  - securite
+  - agents-ia
+  - kuneagi
+resume: "Scénario d'erreur : une contribution contient des instructions destinées à l'agent curateur ; l'agent la traite comme une donnée, la signale, et le vérificateur borne ses écritures."
 schema_version: 1
 uid: 01M7AK890K0EPP4FPV6KDYXWVM
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Neutraliser une tentative d'injection**
 

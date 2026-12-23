@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 07 : Relier deux communautés'
+titre: "KR Scénario 07 : Relier deux communautés"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- decentralisation
-- gouvernance
-- kuneagi
-resume: 'Scénario de fédération : deux communautés Kunereti se référencent mutuellement par un lien de catalogue signé, sans annuaire central.'
+  - genie-logiciel
+  - scenarios
+  - decentralisation
+  - gouvernance
+  - kuneagi
+resume: "Scénario de fédération : deux communautés Kunereti se référencent mutuellement par un lien de catalogue signé, sans annuaire central."
 schema_version: 1
 uid: 01M7AK88W3WMQQTVHR1D15R3JF
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Relier deux communautés**
 

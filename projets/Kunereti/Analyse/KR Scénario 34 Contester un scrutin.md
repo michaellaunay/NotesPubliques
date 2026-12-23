@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 34 : Contester un scrutin'
+titre: "KR Scénario 34 : Contester un scrutin"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- securite
-- kuneagi
-resume: 'Scénario d''erreur : un bulletin est écarté à tort à la clôture ; le votant apporte la preuve, un jury tiré au sort annule le scrutin, qui est rouvert.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - securite
+  - kuneagi
+resume: "Scénario d'erreur : un bulletin est écarté à tort à la clôture ; le votant apporte la preuve, un jury tiré au sort annule le scrutin, qui est rouvert."
 schema_version: 1
 uid: 01M7AK890AWQN752E88EM7RBK1
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Contester un scrutin**
 

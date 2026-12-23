@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 10 : Lancer un appel à idées'
+titre: "KR Scénario 10 : Lancer un appel à idées"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- kuneagi
-resume: 'Scénario de lancement d''un appel à idées : thème, public visé, échéance, puis collecte des contributions jusqu''à la clôture.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - kuneagi
+resume: "Scénario de lancement d'un appel à idées : thème, public visé, échéance, puis collecte des contributions jusqu'à la clôture."
 schema_version: 1
 uid: 01M7AK88WJW4D3G9D4DBKR4AFR
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Lancer un appel à idées**
 

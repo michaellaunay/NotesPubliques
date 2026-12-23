@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 13 : Explorer la carte des contenus'
+titre: "KR Scénario 13 : Explorer la carte des contenus"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- obsidian
-- metadonnees
-- kuneagi
-resume: 'Scénario de consultation : navigation dans le graphe des parentés entre contributions, idées, propositions et amendements, lu dans les en-têtes des fichiers.'
+  - genie-logiciel
+  - scenarios
+  - obsidian
+  - metadonnees
+  - kuneagi
+resume: "Scénario de consultation : navigation dans le graphe des parentés entre contributions, idées, propositions et amendements, lu dans les en-têtes des fichiers."
 schema_version: 1
 uid: 01M7AK88X181RAAPK31MCKEFM2
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Explorer la carte des contenus**
 

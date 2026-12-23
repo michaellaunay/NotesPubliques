@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 51 : Faire vérifier un scrutin par un tiers'
+titre: "KR Scénario 51 : Faire vérifier un scrutin par un tiers"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- securite
-- kuneagi
-resume: 'Scénario de transparence : un tiers non membre obtient une copie des dépôts publics, rejoue les contrôles et le dépouillement d''un scrutin, et exporte les données sans accéder à aucune identité.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - securite
+  - kuneagi
+resume: "Scénario de transparence : un tiers non membre obtient une copie des dépôts publics, rejoue les contrôles et le dépouillement d'un scrutin, et exporte les données sans accéder à aucune identité."
 schema_version: 1
 uid: 01M7AQAB5PKRS63JN6F5S4WSBD
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Faire vérifier un scrutin par un tiers**
 

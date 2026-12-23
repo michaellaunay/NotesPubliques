@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 21 : Clore l''itération : publier ou continuer'
+titre: "KR Scénario 21 : Clore l'itération : publier ou continuer"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- democratie
-- workflow
-- kuneagi
-resume: 'Scénario de fin d''itération : le groupe vote la publication de la proposition ou une nouvelle itération, dont il choisit alors la durée et le mode de travail.'
+  - genie-logiciel
+  - scenarios
+  - democratie
+  - workflow
+  - kuneagi
+resume: "Scénario de fin d'itération : le groupe vote la publication de la proposition ou une nouvelle itération, dont il choisit alors la durée et le mode de travail."
 schema_version: 1
 uid: 01M7AK88YA3T7HATANG76V212H
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Clore l'itération : publier ou continuer**
 

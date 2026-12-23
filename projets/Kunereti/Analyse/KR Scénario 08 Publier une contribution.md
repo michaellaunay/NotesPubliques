@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 08 : Publier une contribution'
+titre: "KR Scénario 08 : Publier une contribution"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- markdown
-- kuneagi
-resume: 'Scénario de publication d''une contribution : le membre écrit ce qu''il a à dire, sans titre ni mots-clés, le brouillon reste dans sa copie personnelle et la publication vaut signature.'
+  - genie-logiciel
+  - scenarios
+  - markdown
+  - kuneagi
+resume: "Scénario de publication d'une contribution : le membre écrit ce qu'il a à dire, sans titre ni mots-clés, le brouillon reste dans sa copie personnelle et la publication vaut signature."
 schema_version: 1
 uid: 01M7AK88W8WQ2CZ6TN3CQREEYS
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Publier une contribution**
 

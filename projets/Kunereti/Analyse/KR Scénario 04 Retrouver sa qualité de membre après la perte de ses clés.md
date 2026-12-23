@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 04 : Retrouver sa qualité de membre après la perte de ses clés'
+titre: "KR Scénario 04 : Retrouver sa qualité de membre après la perte de ses clés"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- cryptographie
-- securite
-- kuneagi
-resume: 'Scénario de perte de clés : révocation de l''ancienne clé, nouvelle vérification par des pairs tirés au sort et rattachement de la nouvelle clé au même membre.'
+  - genie-logiciel
+  - scenarios
+  - cryptographie
+  - securite
+  - kuneagi
+resume: "Scénario de perte de clés : révocation de l'ancienne clé, nouvelle vérification par des pairs tirés au sort et rattachement de la nouvelle clé au même membre."
 schema_version: 1
 uid: 01M7AK88VNX34CFE1CPNCSNZN7
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Retrouver sa qualité de membre après la perte de ses clés**
 

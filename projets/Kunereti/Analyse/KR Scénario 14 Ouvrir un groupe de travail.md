@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 14 : Ouvrir un groupe de travail'
+titre: "KR Scénario 14 : Ouvrir un groupe de travail"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- git
-- workflow
-- kuneagi
-resume: 'Scénario d''ouverture d''un groupe de travail à partir d''une idée mûre : création du dépôt du groupe, de la proposition découpée en sections et de son recensement dans la communauté.'
+  - genie-logiciel
+  - scenarios
+  - git
+  - workflow
+  - kuneagi
+resume: "Scénario d'ouverture d'un groupe de travail à partir d'une idée mûre : création du dépôt du groupe, de la proposition découpée en sections et de son recensement dans la communauté."
 schema_version: 1
 uid: 01M7AK88X6V0PX947GY3PW222D
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Ouvrir un groupe de travail**
 

@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 42 : Rechercher et suivre ses centres d''intérêt'
+titre: "KR Scénario 42 : Rechercher et suivre ses centres d'intérêt"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- metadonnees
-- obsidian
-- kuneagi
-resume: 'Scénario de recherche : tri et filtres sur les contenus, requêtes mémorisées comme centres d''intérêt, alertes calculées localement quand un contenu nouveau y répond.'
+  - genie-logiciel
+  - scenarios
+  - metadonnees
+  - obsidian
+  - kuneagi
+resume: "Scénario de recherche : tri et filtres sur les contenus, requêtes mémorisées comme centres d'intérêt, alertes calculées localement quand un contenu nouveau y répond."
 schema_version: 1
 uid: 01M7AQA2F4DX0QXQ9JFGPPVCXK
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Rechercher et suivre ses centres d'intérêt**
 

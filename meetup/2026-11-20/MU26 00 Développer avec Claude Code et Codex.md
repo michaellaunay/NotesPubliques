@@ -4,7 +4,7 @@ aliases:
   - Meetup 2026
   - Meetup Développer avec Claude Code et Codex
 type: cours
-statut: brouillon
+statut: actif
 para: ressource
 domaines:
   - enseignement

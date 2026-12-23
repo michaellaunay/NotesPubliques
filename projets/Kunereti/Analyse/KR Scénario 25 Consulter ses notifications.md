@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 25 : Consulter ses notifications'
+titre: "KR Scénario 25 : Consulter ses notifications"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- messagerie
-- decentralisation
-- kuneagi
-resume: 'Scénario de notification sans serveur : l''appareil du membre déduit ce qui le concerne de ce qui a changé depuis sa dernière synchronisation.'
+  - genie-logiciel
+  - scenarios
+  - messagerie
+  - decentralisation
+  - kuneagi
+resume: "Scénario de notification sans serveur : l'appareil du membre déduit ce qui le concerne de ce qui a changé depuis sa dernière synchronisation."
 schema_version: 1
 uid: 01M7AK88YY8HF311PXYPD00TJY
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Consulter ses notifications**
 

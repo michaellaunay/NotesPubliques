@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 38 : Quitter la communauté'
+titre: "KR Scénario 38 : Quitter la communauté"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- securite
-- kuneagi
-resume: 'Scénario de démission : confirmation différée, révocation des clés, sortie des groupes, restitution des jetons, quarantaine avant toute nouvelle candidature, et limites de l''effacement.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - securite
+  - kuneagi
+resume: "Scénario de démission : confirmation différée, révocation des clés, sortie des groupes, restitution des jetons, quarantaine avant toute nouvelle candidature, et limites de l'effacement."
 schema_version: 1
 uid: 01M7AQA2EG2CN8HNK0V5Q79GD6
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Quitter la communauté**
 

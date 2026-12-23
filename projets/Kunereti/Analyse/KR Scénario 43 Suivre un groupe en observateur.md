@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 43 : Suivre un groupe en observateur'
+titre: "KR Scénario 43 : Suivre un groupe en observateur"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- workflow
-- kuneagi
-resume: 'Scénario de l''observateur : un membre suit un groupe de travail sans y participer, lit le texte et les amendements, apporte des arguments au débat, sans voter.'
+  - genie-logiciel
+  - scenarios
+  - workflow
+  - kuneagi
+resume: "Scénario de l'observateur : un membre suit un groupe de travail sans y participer, lit le texte et les amendements, apporte des arguments au débat, sans voter."
 schema_version: 1
 uid: 01M7AQA2F81BC8NFCY0JQCE0WC
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Suivre un groupe en observateur**
 

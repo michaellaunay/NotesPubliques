@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 33 : Refuser une fusion illégale'
+titre: "KR Scénario 33 : Refuser une fusion illégale"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- securite
-- workflow
-- kuneagi
-resume: 'Scénario d''erreur : une autorité tente de fusionner un amendement qui n''a pas été adopté ; le vérificateur, hébergé hors du dépôt, refuse la transition.'
+  - genie-logiciel
+  - scenarios
+  - securite
+  - workflow
+  - kuneagi
+resume: "Scénario d'erreur : une autorité tente de fusionner un amendement qui n'a pas été adopté ; le vérificateur, hébergé hors du dépôt, refuse la transition."
 schema_version: 1
 uid: 01M7AK8905R28YF0Q8VVSNN026
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Refuser une fusion illégale**
 

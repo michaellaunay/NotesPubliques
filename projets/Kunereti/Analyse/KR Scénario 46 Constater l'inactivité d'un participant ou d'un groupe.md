@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 46 : Constater l''inactivité d''un participant ou d''un groupe'
+titre: "KR Scénario 46 : Constater l'inactivité d'un participant ou d'un groupe"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- workflow
-- kuneagi
-resume: 'Scénario des échéances sans serveur : participant inactif rétrogradé en observateur après avertissement, groupe inactif ou infructueux dissous, proposition insuffisamment soutenue retirée, puis réactivation.'
+  - genie-logiciel
+  - scenarios
+  - workflow
+  - kuneagi
+resume: "Scénario des échéances sans serveur : participant inactif rétrogradé en observateur après avertissement, groupe inactif ou infructueux dissous, proposition insuffisamment soutenue retirée, puis réactivation."
 schema_version: 1
 uid: 01M7AQAB4V1QAN0KZY3YJCB3VQ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Constater l'inactivité d'un participant ou d'un groupe**
 

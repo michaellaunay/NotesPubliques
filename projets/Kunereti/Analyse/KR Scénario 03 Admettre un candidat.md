@@ -1,29 +1,29 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 03 : Admettre un candidat'
+titre: "KR Scénario 03 : Admettre un candidat"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- cryptographie
-- kuneagi
-resume: 'Scénario d''admission d''un candidat : tirage au sort vérifiable des vérificateurs, vérification d''identité hors dépôt, attestations signées et passage à l''état de membre.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - cryptographie
+  - kuneagi
+resume: "Scénario d'admission d'un candidat : tirage au sort vérifiable des vérificateurs, vérification d'identité hors dépôt, attestations signées et passage à l'état de membre."
 schema_version: 1
 uid: 01M7AK88VGMPQ8GTD0868QZWGJ
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Admettre un candidat**
 

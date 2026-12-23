@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 12 : Contester une fiche d''idée'
+titre: "KR Scénario 12 : Contester une fiche d'idée"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- agents-ia
-- kuneagi
-resume: 'Scénario de contestation d''une fiche d''idée par un membre mal résumé ou fusionné à tort : la contestation est une contribution que le curateur relit.'
+  - genie-logiciel
+  - scenarios
+  - agents-ia
+  - kuneagi
+resume: "Scénario de contestation d'une fiche d'idée par un membre mal résumé ou fusionné à tort : la contestation est une contribution que le curateur relit."
 schema_version: 1
 uid: 01M7AK88WWHYQHEHGGBGD7K56R
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Contester une fiche d'idée**
 

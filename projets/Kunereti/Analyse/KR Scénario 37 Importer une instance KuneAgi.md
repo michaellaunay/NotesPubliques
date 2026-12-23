@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 37 : Importer une instance KuneAgi'
+titre: "KR Scénario 37 : Importer une instance KuneAgi"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- migration
-- kuneagi
-resume: 'Scénario de reprise de l''existant : export de la base d''une instance KuneAgi ou Nova-Ideo et conversion en dépôts Kunereti, les membres devant ensuite créer leurs clés.'
+  - genie-logiciel
+  - scenarios
+  - migration
+  - kuneagi
+resume: "Scénario de reprise de l'existant : export de la base d'une instance KuneAgi ou Nova-Ideo et conversion en dépôts Kunereti, les membres devant ensuite créer leurs clés."
 schema_version: 1
 uid: 01M7AK890RFCZTF6J00E13VQ92
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Importer une instance KuneAgi**
 

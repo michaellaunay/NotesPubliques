@@ -1,28 +1,28 @@
 ---
-statut: brouillon
+statut: a-relire
 para: projet
 domaines:
-- recherche
+  - recherche
 auteurs:
-- Michaël Launay
+  - Michaël Launay
 confidentialite: publique
 publication:
-- notes-publiques
+  - notes-publiques
 rag: true
-titre: 'KR Scénario 49 : Suivre la mise en œuvre d''une proposition adoptée'
+titre: "KR Scénario 49 : Suivre la mise en œuvre d'une proposition adoptée"
 type: document
 themes:
-- genie-logiciel
-- scenarios
-- gouvernance
-- kuneagi
-resume: 'Scénario de suivi après l''avis du comité : proposition restée à l''étude et retravaillée jusqu''à la réunion suivante, puis comptes rendus d''avancement de la mise en œuvre.'
+  - genie-logiciel
+  - scenarios
+  - gouvernance
+  - kuneagi
+resume: "Scénario de suivi après l'avis du comité : proposition restée à l'étude et retravaillée jusqu'à la réunion suivante, puis comptes rendus d'avancement de la mise en œuvre."
 schema_version: 1
 uid: 01M7AQAB5ADP3CQJMMBXM09ZD2
 date_creation: 2026-11-13
 langue: fr
 date_modification: 2026-11-13
-metadata_verifiees: false
+metadata_verifiees: true
 ---
 # **Suivre la mise en œuvre d'une proposition adoptée**
 
