@@ -1,36 +1,36 @@
 ---
 schema_version: 1
 uid: 01M8H6X3QC8DKP33EFCG7B7K56
-titre: "Lulilo : scanner libre de livres grand format à berceau en V motorisé — note de présentation"
+titre: 'Lulilo : scanner libre de livres grand format à berceau en V motorisé — note de présentation'
 aliases:
-  - Lulilo
-  - Scanner à berceau automatique
-  - Scanner de livres grand format à barrettes CIS
+- Lulilo
+- Scanner à berceau automatique
+- Scanner de livres grand format à barrettes CIS
 type: document
 statut: a-relire
 para: projet
 domaines:
-  - recherche
+- recherche
 themes:
-  - numerisation
-  - scanner-diy
-  - fabrication
-  - optique
-  - mecatronique
-  - vision-par-ordinateur
-  - materiel-libre
-  - bibliotheques
-resume: "Présentation complète du projet Lulilo : un scanner libre pour livres reliés jusqu'à l'A3 par page, ouverts à 100°, dont la tête de verre en V contient deux barrettes CIS récupérées sur des scanners Viisan VF3240, complétées par une caméra en polarisation croisée pour la zone de reliure et par un berceau motorisé à effort contrôlé. État de l'art depuis Hiroshi Yanagisawa, faits établis par le pilote libre du VF3240, analyse des trois verrous (reliure, caméra, berceau), architecture logicielle, critères de recette fondés sur FADGI 2023, risques, galop d'essai préalable sur des scanners A4 de récupération, lots et planning du 15 décembre 2026 au 15 juin 2027, budget, licences, décisions à prendre et références."
+- numerisation
+- scanner-diy
+- fabrication
+- optique
+- mecatronique
+- vision-par-ordinateur
+- materiel-libre
+- bibliotheques
+resume: 'Présentation complète du projet Lulilo : un scanner libre pour livres reliés jusqu''à l''A3 par page, ouverts à 100°, dont la tête de verre en V contient deux barrettes CIS récupérées sur des scanners Viisan VF3240, complétées par une caméra en polarisation croisée pour la zone de reliure et par un berceau motorisé à effort contrôlé. État de l''art depuis Hiroshi Yanagisawa, faits établis par le pilote libre du VF3240, analyse des trois verrous (reliure, caméra, berceau), architecture logicielle, critères de recette fondés sur FADGI 2023, risques, galop d''essai préalable sur des scanners A4 de récupération, lots et planning du 28 décembre 2026 au 28 juin 2027, budget, licences, décisions à prendre et références.'
 auteurs:
-  - Michaël Launay
+- Michaël Launay
 langue: fr
 date_creation: 2026-11-28
-date_modification: 2026-11-30
+date_modification: 2026-12-26
 confidentialite: publique
 publication:
-  - notes-publiques
+- notes-publiques
 rag: true
-metadata_verifiees: true
+metadata_verifiees: false
 ---
 # Lulilo : un scanner libre pour les livres grand format
 
@@ -49,18 +49,20 @@ metadata_verifiees: true
 | --- | --- |
 | **Quoi** | Un prototype de scanner de livres : tête de verre en V contenant deux barrettes CIS, caméra pour la zone de reliure, berceau motorisé à effort contrôlé. |
 | **Pour quels livres** | Reliés, jusqu'à 304 × 426 mm par page, soit l'A3 et un livre ouvert proche de l'A2 ; ouverts à 100° environ. |
-| **Pour qui** | Associations, petites bibliothèques, services d'archives, généalogistes, collectionneurs. En premier lieu Biblioteko, la bibliothèque numérique décentralisée que développe Logikascium. |
+| **Pour qui** | Les associations, bibliothèques, services d'archives, généalogistes et collectionneurs. Le projet **Le Commun des livres** prévoit de numériser d'abord *La Maison Rustique*. |
 | **Pourquoi maintenant** | Un scanner A3 à capteur CIS coûte 399 € [5] ; un pilote libre en documente le protocole depuis l'automne 2026 [3] ; la chaîne OCR locale est prête. |
 | **Ce qui est nouveau** | Loger des barrettes de scanner à plat dans une tête en V. L'idée a été envisagée puis laissée de côté par la communauté DIY Book Scanner, faute de pouvoir approcher la reliure [8]. Lulilo traite ce point par une caméra d'appoint. |
 | **Ce que cela coûte** | Environ 4 800 € TTC de matériel pour le prototype, plus la gratification d'un stage de six mois, de l'ordre de 4 000 €. |
-| **Quand** | Un stage de six mois, du 15 décembre 2026 au 15 juin 2027. Il s'ouvre par un galop d'essai sur des scanners A4 de récupération, puis enchaîne six jalons, avec un résultat utilisable à chacun. |
+| **Quand** | Un stage de six mois, du 28 décembre 2026 au 28 juin 2027. Il s'ouvre par un galop d'essai sur des scanners A4 de récupération, puis enchaîne six jalons, avec un résultat utilisable à chacun. |
 | **Ce qui peut échouer** | La largeur réelle de la bande non lue, la mise au point des barrettes hors de leur boîtier, leur comportement une fois inclinées. Ces trois points sont mesurés avant toute fabrication. |
 
 # 1. D'où l'on part
 
 ## 1.1 Logikascium et la chaîne de la connaissance
 
-Logikascium travaille sur toute la chaîne de la connaissance : numérisation, curation, organisation, traduction, automatisation, exploitation par l'IA, sécurisation, diffusion. Les maillons du milieu et de la fin sont outillés. La reconnaissance de caractères par modèles multimodaux locaux, la conversion en Markdown, le découpage, l'indexation et l'interrogation sont décrits dans [[Chaîne complète de numérisation OCR Markdown traduction RAG local]]. La diffusion est l'objet de Biblioteko, bibliothèque numérique libre et décentralisée pensée pour une association qui numérise des livres du domaine public et les prête (le sujet du [[Projet Encadré]] en donne le cahier des charges pédagogique).
+Logikascium travaille sur toute la chaîne de la connaissance : numérisation, curation, organisation, traduction, automatisation, exploitation par l'IA, sécurisation, diffusion. Les maillons du milieu et de la fin sont outillés. La reconnaissance de caractères par modèles multimodaux locaux, la conversion en Markdown, le découpage, l'indexation et l'interrogation sont décrits dans [[Chaîne complète de numérisation OCR Markdown traduction RAG local]]. Le sujet du [[Projet Encadré]] présente le cahier des charges pédagogique d'une bibliothèque numérique décentralisée.
+
+**Le Commun des livres** réunit ces travaux pour préserver les livres anciens et partager les savoirs. Lulilo est le scanner du projet. Biblioteko V2 doit permettre à plusieurs bibliothèques de conserver des copies et d'appliquer les conditions d'accès et de diffusion propres à chaque œuvre. *La Maison Rustique* sera la première collection numérisée.
 
 Le premier maillon, lui, dépend encore du matériel disponible. Pour un livre de poche ou un in-octavo, ce matériel existe à tous les prix. Pour un grand livre, il n'existe qu'à deux extrémités : le bricolage, qui plafonne en résolution, et la machine professionnelle, qui plafonne en accessibilité.
 
@@ -540,9 +542,9 @@ Chaque critère est mesuré sur mire, puis vérifié sur trois livres témoins c
 | Raccord visible entre barrette et caméra | probable | mires, recalage local, fondu | accepter une couture visible mais lisible : l'OCR n'en souffre pas |
 | Pincement, livre écrasé, vitre brisée | faible si les barrières sont en place, grave | section 6.3 ; essais sur des livres sans valeur | — |
 | Périmètre trop large pour un stage | probable | lots ordonnés par incertitude levée ; un résultat publiable à chaque jalon | s'arrêter au jalon atteint ; second stage |
-| Le galop d'essai s'éternise, ou rassure à tort | possible | quatre semaines au plus, bilan écrit le 15 janvier ; aucune conclusion sur le VF3240 sans mesure sur le VF3240 | passer au VF3240 quel que soit l'état de la petite tête en V |
+| Le galop d'essai s'éternise, ou rassure à tort | possible | quatre semaines au plus, bilan écrit le 29 janvier ; aucune conclusion sur le VF3240 sans mesure sur le VF3240 | passer au VF3240 quel que soit l'état de la petite tête en V |
 | Le VF3240 disparaît du commerce ou change de révision | possible à terme | noter la révision de chaque exemplaire ; modèles vendus sous d'autres marques | les principes se transposent à une autre barrette A3 |
-| La campagne de financement n'aboutit pas | possible | le socle ne dépend pas d'elle | périmètre réduit à la tête en V |
+| Les dons mensuels ne couvrent pas les achats prévus | possible | Logikascium assure le démarrage du stage. Vérifier les fonds reçus avant chaque commande. | reporter les achats complémentaires et documenter la dernière maquette utilisable |
 | Une antériorité ou un brevet gêne une exploitation | non évalué | projet ouvert et non commercial | recherche d'antériorités avant toute commercialisation [16] |
 
 # 10. Lots, jalons, moyens
@@ -571,7 +573,7 @@ G4 est facultative : elle n'est entreprise que si G3 est acquise à la fin de la
 
 **Ce que le galop d'essai ne dira pas.** Tout ce qui est propre au VF3240 reste à mesurer : ses cotes, son pilote, sa calibration, le comportement d'une barrette de 33 cm sur un guidage incliné. Une barrette A4 est plus courte, plus légère, guidée autrement ; qu'elle supporte l'inclinaison ne prouve pas que l'autre la supportera. Le galop d'essai réduit le risque de maladresse et le risque de méthode. Il ne réduit pas le risque technique du format A3.
 
-**Sa durée est bornée.** Quatre semaines, de la deuxième à la cinquième, fêtes comprises : c'est un travail qui ne dépend d'aucune livraison. Le 15 janvier, on écrit ce qui se transpose et ce qui ne se transpose pas, et l'on passe au VF3240, que la petite tête fonctionne ou non. Une maquette A4 aboutie est tentante à perfectionner ; ce n'est pas l'objet du projet.
+**Sa durée est bornée.** Le galop d'essai occupe quatre semaines, de la deuxième à la cinquième. Il commence le lundi 4 janvier 2027 et ne dépend d'aucune livraison. Le vendredi 29 janvier, on consigne ce qui se transpose au VF3240 et ce qui ne se transpose pas, que la petite tête fonctionne ou non. Une maquette A4 aboutie est tentante à perfectionner ; ce n'est pas l'objet du projet.
 
 ## 10.2 Une échelle de maquettes
 
@@ -604,52 +606,55 @@ M0, M1 et M2 ne démontent rien. Si elles concluent mal, il reste deux scanners 
 | 5. Logiciel | orchestration, d'abord sur les scanners A4 ; acquisition, recalage, fusion, export | toutes | 3 à 23 |
 | 6. Recette et transmission | mesures, livres témoins, notice, rapport | M8 | 21 à 26 |
 
-Les semaines sont comptées à partir du mardi 15 décembre 2026, premier jour du stage. La vingt-sixième s'achève le 14 juin 2027 ; le stage se termine le 15.
+La première semaine commence le lundi 28 décembre 2026. La vingt-sixième s'achève le dimanche 27 juin 2027. Le stage se termine le lundi 28 juin.
 
 | Jalon | Semaine | Date | Ce qui est acquis si l'on s'arrête là |
 | --- | --- | --- | --- |
-| J0. Galop d'essai conclu | 5 | 15 janvier 2027 | une petite tête en V au format A4, une méthode de mesure rodée, l'ossature du logiciel, et la liste de ce qui se transpose au format A3 |
-| J1. Banc caractérisé | 8 | 5 février | un rapport de mesures inédit sur le comportement d'un scanner CIS A3 incliné et hors boîtier, et des contributions au pilote libre |
-| J2. Bande non lue mesurée | 11 | 26 février | la réponse chiffrée à la question que la communauté pose depuis quinze ans |
-| J3. Tête complète | 15 | 26 mars | un scanner en V utilisable à la main pour les livres à grandes marges |
-| J4. Reliure restituée | 18 | 16 avril | des pages complètes, pli compris |
-| J5. Cycle automatique | 21 | 7 mai | une machine qu'un opérateur non spécialiste peut conduire |
-| J6. Recette prononcée | 25 | 4 juin | une machine qualifiée, documentée, reproductible |
+| J0. Galop d'essai conclu | 5 | 29 janvier 2027 | une petite tête en V au format A4, une méthode de mesure rodée, l'ossature du logiciel, et la liste de ce qui se transpose au format A3 |
+| J1. Banc caractérisé | 8 | 19 février | un rapport de mesures inédit sur le comportement d'un scanner CIS A3 incliné et hors boîtier, et des contributions au pilote libre |
+| J2. Bande non lue mesurée | 11 | 12 mars | la réponse chiffrée à la question que la communauté pose depuis quinze ans |
+| J3. Tête complète | 15 | 9 avril | un scanner en V utilisable à la main pour les livres à grandes marges |
+| J4. Reliure restituée | 18 | 30 avril | des pages complètes, pli compris |
+| J5. Cycle automatique | 21 | 21 mai | une machine qu'un opérateur non spécialiste peut conduire |
+| J6. Recette prononcée | 25 | 18 juin | une machine qualifiée, documentée, reproductible |
 
 ```mermaid
 gantt
-    title Planning du 15 décembre 2026 au 15 juin 2027
+    title Planning du 28 décembre 2026 au 28 juin 2027
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section Se faire la main
-    Lot 0 Appropriation et plan d'essais          :l0, 2026-12-15, 2w
-    Galop d'essai sur scanners A4 de récupération :g0, 2026-12-22, 4w
-    J0 Galop d'essai conclu                       :milestone, j0, 2027-01-15, 0d
+    Début du stage (28/12)                        :milestone, debut, 2026-12-28, 0d
+    Lot 0 Appropriation et plan d'essais          :l0, 2026-12-28, 2w
+    Galop d'essai sur scanners A4 de récupération :g0, 2027-01-04, 4w
+    J0 Galop d'essai conclu (29/01)               :milestone, j0, 2027-01-29, 0d
     section Mesurer
-    Lot 1 Caractérisation du VF3240               :l1, 2027-01-12, 4w
-    J1 Banc caractérisé                           :milestone, j1, 2027-02-05, 0d
+    Lot 1 Caractérisation du VF3240               :l1, 2027-01-25, 4w
+    J1 Banc caractérisé (19/02)                   :milestone, j1, 2027-02-19, 0d
     section Tête en V
-    Lot 2 Demi-tête puis tête complète            :l2, 2027-02-02, 8w
-    J2 Bande non lue mesurée                      :milestone, j2, 2027-02-26, 0d
-    J3 Tête complète                              :milestone, j3, 2027-03-26, 0d
-    Lot 3 Caméra de reliure                       :l3, 2027-03-02, 7w
-    J4 Reliure restituée                          :milestone, j4, 2027-04-16, 0d
+    Lot 2 Demi-tête puis tête complète            :l2, 2027-02-15, 8w
+    J2 Bande non lue mesurée (12/03)              :milestone, j2, 2027-03-12, 0d
+    J3 Tête complète (09/04)                      :milestone, j3, 2027-04-09, 0d
+    Lot 3 Caméra de reliure                       :l3, 2027-03-15, 7w
+    J4 Reliure restituée (30/04)                  :milestone, j4, 2027-04-30, 0d
     section Berceau
-    Lot 4 Berceau motorisé                        :l4, 2027-02-16, 11w
-    J5 Cycle automatique                          :milestone, j5, 2027-05-07, 0d
+    Lot 4 Berceau motorisé                        :l4, 2027-03-01, 11w
+    J5 Cycle automatique (21/05)                  :milestone, j5, 2027-05-21, 0d
     section Logiciel
-    Lot 5 Orchestration, recalage, fusion         :l5, 2026-12-29, 21w
+    Lot 5 Orchestration, recalage, fusion         :l5, 2027-01-11, 21w
     section Transmettre
-    Lot 6 Recette, notice, rapport                :l6, 2027-05-04, 6w
-    J6 Recette prononcée                          :milestone, j6, 2027-06-04, 0d
-    Fin du stage                                  :milestone, fin, 2027-06-15, 0d
+    Lot 6 Recette, notice, rapport                :l6, 2027-05-17, 6w
+    J6 Recette prononcée (18/06)                  :milestone, j6, 2027-06-18, 0d
+    Fin du stage (28/06)                          :milestone, fin, 2027-06-28, 0d
 ```
+
+Les barres couvrent des semaines entières. Les essais de recette débutent le mardi 18 mai, au lendemain du lundi de Pentecôte.
 
 Pour loger le galop d'essai dans les six mois, la caractérisation, la tête en V, la caméra et la recette cèdent chacune une semaine par rapport à un enchaînement qui s'en passerait. Le pari est que les gestes et la méthode déjà acquis les font regagner.
 
 ## 10.4 Moyens
 
-Un élève-ingénieur à plein temps pendant six mois, du 15 décembre 2026 au 15 juin 2027, soit les 26 semaines que JUNIA HEI prévoit pour un stage de fin d'études [23], encadré par Michaël Launay ([[Lulilo Sujet de stage]]). Des scanners A4 de récupération pour le galop d'essai. Un poste Linux, une imprimante 3D, l'outillage courant. Un miroitier pour la découpe et le polissage des vitres. Au besoin, un atelier partagé pour les usinages.
+Un élève-ingénieur à plein temps pendant six mois, du 28 décembre 2026 au 28 juin 2027, sous la direction de Michaël Launay ([[Lulilo Sujet de stage]]). Une journée de clôture suit les 26 semaines prévues par JUNIA HEI pour le stage de fin d'études [23]. Des scanners A4 de récupération pour le galop d'essai. Un poste Linux, une imprimante 3D, l'outillage courant. Un miroitier pour la découpe et le polissage des vitres. Au besoin, un atelier partagé pour les usinages.
 
 # 11. Budget
 
@@ -681,11 +686,13 @@ Les prix sont des prix publics TTC relevés ou estimés fin novembre 2026. Ils s
 
 Le troisième VF3240 est une assurance contre la casse. Si le galop d'essai montre que le démontage est maîtrisé, son achat peut attendre le premier incident. Le peu de verre et de consommables que demande le galop d'essai est pris sur le poste Atelier.
 
-S'y ajoute la gratification du stage. Du 15 décembre 2026 au 15 juin 2027, on compte 126 jours ouvrés, soit 882 heures (C). Le taux minimal est de 4,50 € de l'heure en 2026 et le reste en 2027, le plafond horaire annoncé en octobre étant inchangé [24] : cela représente 3 969 €.
+S'y ajoute la gratification du stage. Du 28 décembre 2026 au 28 juin 2027 inclus, à raison de sept heures par jour du lundi au vendredi, on compte 127 jours de présence, soit 889 heures (C). Ce calcul suppose que les [jours fériés](https://www.service-public.gouv.fr/particuliers/actualites/A19019) sont chômés, y compris le lundi de Pentecôte. Au taux de 4,50 € de l'heure retenu pour 2026 et 2027 [24], la gratification s'élève à 4 000,50 €.
 
 Le projet coûte donc de l'ordre de **8 800 €**, sans compter le temps d'encadrement ni l'atelier.
 
-Le principe de financement proposé est le suivant, à confirmer. Logikascium porte ce qui conditionne le démarrage : les deux premiers scanners, les maquettes M0 à M3 et l'accueil du stagiaire. Le galop d'essai, sur des scanners de récupération, ne coûte rien. Le stage ne dépend donc d'aucun financement extérieur. Une campagne de financement participatif est en préparation pour le reste du matériel et pour la suite : documentation de reproduction, second exemplaire. Elle se déroulerait pendant le stage, et ses fonds arriveraient vers la mi-mars, au moment d'acheter la caméra et le berceau.
+Logikascium prévoit d'assurer le démarrage du stage, notamment l'accueil du stagiaire, les deux premiers scanners et les maquettes M0 à M3. Le stage ne dépend pas du montant collecté. La conception du berceau et le choix de la caméra commenceraient en mars. Avant de passer chaque commande, Logikascium vérifiera le montant déjà disponible et la part qu'elle peut avancer.
+
+La campagne de dons mensuels **Le Commun des livres** sur Ulule est prévue à partir du 28 décembre 2026. Elle contribuerait à financer le scanner, la numérisation des ouvrages, la reconnaissance de caractères, la relecture et la finalisation de Biblioteko V2. La bibliothèque et les dépôts publics GitHub et GitLab donneront accès aux éditions diffusables, y compris aux personnes qui ne contribuent pas. La publication et l'hébergement se poursuivront après le stage.
 
 # 12. Ouverture et licences
 

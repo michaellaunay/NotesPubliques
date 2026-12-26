@@ -1,43 +1,43 @@
 ---
 schema_version: 1
 uid: 01M8H6X2R4CBWQFQ5BKH3YAHZY
-titre: "Lulilo : sujet de stage — scanner libre de livres grand format à berceau en V motorisé"
+titre: 'Lulilo : sujet de stage — scanner libre de livres grand format à berceau en V motorisé'
 aliases:
-  - Sujet de stage Lulilo
-  - Stage scanner à berceau automatique
+- Sujet de stage Lulilo
+- Stage scanner à berceau automatique
 type: document
 statut: a-relire
 para: projet
 domaines:
-  - recherche
+- recherche
 themes:
-  - numerisation
-  - scanner-diy
-  - fabrication
-  - mecatronique
-  - vision-par-ordinateur
-  - stage
-  - bibliotheques
-resume: "Sujet de stage de six mois proposé par Logikascium à un élève-ingénieur de JUNIA HEI : concevoir, construire et qualifier le prototype d'un scanner libre de livres grand format (jusqu'à l'A3 par page) à berceau en V motorisé, associant deux barrettes CIS récupérées sur des scanners Viisan VF3240 et une caméra pour la zone de reliure. Missions par lots, livrables, critères de réussite mesurables, planning sur six mois du 15 décembre 2026 au 15 juin 2027, précédé d'un galop d'essai sur des scanners A4 de récupération, conditions et profil."
+- numerisation
+- scanner-diy
+- fabrication
+- mecatronique
+- vision-par-ordinateur
+- stage
+- bibliotheques
+resume: 'Sujet de stage de six mois proposé par Logikascium à un élève-ingénieur de JUNIA HEI : concevoir, construire et qualifier le prototype d''un scanner libre de livres grand format (jusqu''à l''A3 par page) à berceau en V motorisé, associant deux barrettes CIS récupérées sur des scanners Viisan VF3240 et une caméra pour la zone de reliure. Missions par lots, livrables, critères de réussite mesurables, planning sur six mois du 28 décembre 2026 au 28 juin 2027, avec un galop d''essai sur des scanners A4 de récupération, conditions et profil.'
 auteurs:
-  - Michaël Launay
+- Michaël Launay
 langue: fr
 date_creation: 2026-11-28
-date_modification: 2026-11-30
+date_modification: 2026-12-26
 confidentialite: publique
 publication:
-  - notes-publiques
+- notes-publiques
 rag: true
-metadata_verifiees: true
+metadata_verifiees: false
 ---
 # Sujet de stage : un scanner libre pour les livres grand format
 
 > [!abstract] En bref
-> Logikascium propose à un élève-ingénieur de JUNIA HEI en dernière année un stage de six mois, du 15 décembre 2026 au 15 juin 2027 : concevoir, construire et qualifier **Lulilo**, prototype d'un scanner capable de numériser des livres reliés jusqu'au format A3 par page sans les ouvrir à plat. La machine associe deux capteurs linéaires CIS récupérés sur des scanners de bureau et logés dans une tête de verre en V, une caméra qui photographie la zone de reliure, et un berceau motorisé qui plaque le livre avec un effort mesuré. Le stage s'ouvre par un galop d'essai sur des scanners A4 de récupération. Plans, code et notice seront publiés sous licences libres. La conception d'ensemble est décrite dans [[Lulilo Note de présentation]].
+> Logikascium propose à un élève-ingénieur de JUNIA HEI en dernière année un stage de six mois, du 28 décembre 2026 au 28 juin 2027 : concevoir, construire et qualifier **Lulilo**, prototype d'un scanner capable de numériser des livres reliés jusqu'au format A3 par page sans les ouvrir à plat. La machine associe deux capteurs linéaires CIS récupérés sur des scanners de bureau et logés dans une tête de verre en V, une caméra qui photographie la zone de reliure, et un berceau motorisé qui plaque le livre avec un effort mesuré. Le stage s'ouvre par un galop d'essai sur des scanners A4 de récupération. Plans, code et notice seront publiés sous licences libres. La conception d'ensemble est décrite dans [[Lulilo Note de présentation]].
 
 > [!warning] Hypothèses à valider avant diffusion
-> - **Période.** Six mois, du 15 décembre 2026 au 15 juin 2027 : c'est l'hypothèse de planning retenue.
-> - **Scanners A4 de récupération.** Les exemplaires du galop d'essai restent à rassembler, et leur prise en charge sous Linux à vérifier, avant le 15 décembre.
+> - **Période.** Le stage est prévu du lundi 28 décembre 2026 au lundi 28 juin 2027.
+> - **Scanners A4 de récupération.** Les exemplaires du galop d'essai restent à rassembler, et leur prise en charge sous Linux à vérifier, avant le 28 décembre.
 > - **Lieu, gratification, moyens d'atelier.** Section 8, à confirmer.
 > - **Nom.** Lulilo est un nom de travail : « berceau » en espéranto.
 
@@ -45,7 +45,7 @@ metadata_verifiees: true
 
 Logikascium est une EURL installée à Fretin, au sud-est de Lille. Elle a été fondée par Michaël Launay, ingénieur en informatique depuis plus de vingt-cinq ans et chargé de cours à l'Université de Lille, à l'ENSAM et à Polytech Lille. Son activité couvre la chaîne complète de la connaissance : numérisation, curation, organisation, traduction, automatisation, exploitation par l'IA, sécurisation et diffusion. Elle s'appuie sur des outils libres développés en interne : OSIA, un système de notes Markdown outillé ([[Obsidian OSIA Construire son système d'exploitation personnel augmenté par l'IA|cours OSIA]]), Biblioteko, une bibliothèque numérique décentralisée, et Kunereti, un outil de délibération répartie.
 
-Le stage porte sur le premier maillon de cette chaîne : faire entrer le papier dans le numérique.
+Le stage consiste à concevoir, construire et tester Lulilo, le scanner du projet **Le Commun des livres**. Il doit permettre de numériser des livres anciens sans abîmer leur reliure. *La Maison Rustique* sera la première collection traitée. Biblioteko V2 doit permettre à plusieurs bibliothèques de conserver les ouvrages et de les partager dans le respect des droits d'auteur.
 
 # 2. Le besoin
 
@@ -84,9 +84,9 @@ Aucune de ces questions n'a de réponse publiée. Elles se tranchent au banc d'e
 | 5. Logiciel | Orchestration du cycle, d'abord sur les scanners A4 ; acquisition des trois sources ; recalage, équilibrage des couleurs et fusion ; export vers la chaîne OCR | 3 à 23 |
 | 6. Recette et transmission | Campagne de mesures ; numérisation de trois ouvrages témoins ; notice de montage ; rapport et soutenance | 21 à 26 |
 
-Les semaines sont comptées à partir du mardi 15 décembre 2026 ; la vingt-sixième s'achève le 14 juin 2027, veille de la fin du stage.
+La première semaine commence le lundi 28 décembre 2026. La vingt-sixième s'achève le dimanche 27 juin 2027. Le stage se termine le lundi 28 juin.
 
-En continu : un journal de bord et un dépôt Git tenus chaque jour ; des contributions au pilote libre quand le projet en a besoin (choisir un appareil parmi deux, valider le fonctionnement sous Linux) ; des points d'avancement illustrés pour la campagne de financement participatif qui accompagne le projet.
+En continu : un journal de bord et un dépôt Git tenus chaque jour ; des contributions au pilote libre quand le projet en a besoin (choisir un appareil parmi deux, valider le fonctionnement sous Linux) ; des points d'avancement illustrés pour la campagne de dons mensuels du **Commun des livres**.
 
 Les lots sont ordonnés pour qu'un résultat utile existe à chaque jalon, même si la suite prend du retard : une petite tête en V au format A4, puis un banc caractérisé, puis une demi-tête, puis une tête complète, puis la reliure restituée, puis le cycle automatique.
 
@@ -121,38 +121,41 @@ Les seuils de qualité d'image viennent des recommandations FADGI de 2023 pour l
 
 ```mermaid
 gantt
-    title Planning du 15 décembre 2026 au 15 juin 2027
+    title Planning du 28 décembre 2026 au 28 juin 2027
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section Se faire la main
-    Lot 0 Appropriation et plan d'essais          :l0, 2026-12-15, 2w
-    Galop d'essai sur scanners A4 de récupération :g0, 2026-12-22, 4w
-    Jalon 0 Galop d'essai conclu                  :milestone, j0, 2027-01-15, 0d
+    Début du stage (28/12)                        :milestone, debut, 2026-12-28, 0d
+    Lot 0 Appropriation et plan d'essais          :l0, 2026-12-28, 2w
+    Galop d'essai sur scanners A4 de récupération :g0, 2027-01-04, 4w
+    J0 Galop d'essai conclu (29/01)               :milestone, j0, 2027-01-29, 0d
     section Mesurer
-    Lot 1 Caractérisation du VF3240               :l1, 2027-01-12, 4w
-    Jalon 1 Banc caractérisé                      :milestone, j1, 2027-02-05, 0d
+    Lot 1 Caractérisation du VF3240               :l1, 2027-01-25, 4w
+    J1 Banc caractérisé (19/02)                   :milestone, j1, 2027-02-19, 0d
     section Tête en V
-    Lot 2 Demi-tête puis tête complète            :l2, 2027-02-02, 8w
-    Jalon 2 Bande non lue mesurée                 :milestone, j2, 2027-02-26, 0d
-    Jalon 3 Tête complète                         :milestone, j3, 2027-03-26, 0d
-    Lot 3 Caméra de reliure                       :l3, 2027-03-02, 7w
-    Jalon 4 Reliure restituée                     :milestone, j4, 2027-04-16, 0d
+    Lot 2 Demi-tête puis tête complète            :l2, 2027-02-15, 8w
+    J2 Bande non lue mesurée (12/03)              :milestone, j2, 2027-03-12, 0d
+    J3 Tête complète (09/04)                      :milestone, j3, 2027-04-09, 0d
+    Lot 3 Caméra de reliure                       :l3, 2027-03-15, 7w
+    J4 Reliure restituée (30/04)                  :milestone, j4, 2027-04-30, 0d
     section Berceau
-    Lot 4 Berceau motorisé                        :l4, 2027-02-16, 11w
-    Jalon 5 Cycle automatique                     :milestone, j5, 2027-05-07, 0d
+    Lot 4 Berceau motorisé                        :l4, 2027-03-01, 11w
+    J5 Cycle automatique (21/05)                  :milestone, j5, 2027-05-21, 0d
     section Logiciel
-    Lot 5 Orchestration, recalage, fusion         :l5, 2026-12-29, 21w
+    Lot 5 Orchestration, recalage, fusion         :l5, 2027-01-11, 21w
     section Transmettre
-    Lot 6 Recette, notice, rapport                :l6, 2027-05-04, 6w
-    Jalon 6 Recette prononcée                     :milestone, j6, 2027-06-04, 0d
-    Fin du stage                                  :milestone, fin, 2027-06-15, 0d
+    Lot 6 Recette, notice, rapport                :l6, 2027-05-17, 6w
+    J6 Recette prononcée (18/06)                  :milestone, j6, 2027-06-18, 0d
+    Fin du stage (28/06)                          :milestone, fin, 2027-06-28, 0d
 ```
 
-Les deux semaines des fêtes comptent chacune un jour férié ; le galop d'essai, qui ne dépend d'aucune livraison, est placé là pour cette raison.
+Les essais sur scanners A4 commencent le lundi 4 janvier. Le vendredi 29 janvier, le stagiaire remet le bilan des méthodes transposables au VF3240.
+
+Les barres couvrent des semaines entières. La semaine 21 commence le lundi de Pentecôte, compté comme jour chômé. Les essais de recette débutent donc le mardi 18 mai.
 
 # 8. Conditions
 
-- **Durée et rythme.** Six mois, du mardi 15 décembre 2026 au mardi 15 juin 2027 : 26 semaines à 35 heures.
+- **Durée et rythme.** Six mois, du lundi 28 décembre 2026 au lundi 28 juin 2027, à raison de 35 heures par semaine. Le planning prévoit 26 semaines de travail puis une journée de clôture.
 - **Lieu.** Fretin (59273), dans les locaux de Logikascium : poste de conception, banc d'essai, impression 3D et outillage courant. Les découpes de verre et les usinages sont confiés à des prestataires ou réalisés dans un atelier partagé. *À confirmer.*
 - **Gratification.** Minimum légal, soit 15 % du plafond horaire de la sécurité sociale : 4,50 € de l'heure en 2026 comme en 2027, le plafond horaire annoncé pour 2027 étant inchangé, soit de l'ordre de 690 € pour un mois de 22 jours. Prise en charge de la moitié de l'abonnement de transport. *Montant à confirmer.*
 - **Encadrement.** Michaël Launay. Point hebdomadaire, revue à chaque jalon, journal de bord relu chaque semaine.
