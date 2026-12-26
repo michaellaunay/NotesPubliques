@@ -14,7 +14,7 @@ auteurs:
   - "Michaël Launay"
 langue: fr
 date_creation: 2026-12-01
-date_modification: 2026-12-23
+date_modification: 2026-12-26
 confidentialite: publique
 publication:
   - notes-publiques
@@ -87,5 +87,5 @@ Index régénéré par `make index` — ne pas éditer à la main. Vue graphique
 
 ## Lulilo
 
-- [[Lulilo Note de présentation]] — Présentation complète du projet Lulilo : un scanner libre pour livres reliés jusqu'à l'A3 par page, ouverts à 100°, dont la tête de verre en V contient deux barrettes CIS récupérées sur des scanners Viisan VF3240, complétées par une caméra en polarisation croisée pour la zone de reliure et par un berceau motorisé à effort contrôlé. État de l'art depuis Hiroshi Yanagisawa, faits établis par le pilote libre du VF3240, analyse des trois verrous (reliure, caméra, berceau), architecture logicielle, critères de recette fondés sur FADGI 2023, risques, galop d'essai préalable sur des scanners A4 de récupération, lots et planning du 15 décembre 2026 au 15 juin 2027, budget, licences, décisions à prendre et références.
-- [[Lulilo Sujet de stage]] — Sujet de stage de six mois proposé par Logikascium à un élève-ingénieur de JUNIA HEI : concevoir, construire et qualifier le prototype d'un scanner libre de livres grand format (jusqu'à l'A3 par page) à berceau en V motorisé, associant deux barrettes CIS récupérées sur des scanners Viisan VF3240 et une caméra pour la zone de reliure. Missions par lots, livrables, critères de réussite mesurables, planning sur six mois du 15 décembre 2026 au 15 juin 2027, précédé d'un galop d'essai sur des scanners A4 de récupération, conditions et profil.
+- [[Lulilo Note de présentation]] — Présentation complète du projet Lulilo : un scanner libre pour livres reliés jusqu'à l'A3 par page, ouverts à 100°, dont la tête de verre en V contient deux barrettes CIS récupérées sur des scanners Viisan VF3240, complétées par une caméra en polarisation croisée pour la zone de reliure et par un berceau motorisé à effort contrôlé. État de l'art depuis Hiroshi Yanagisawa, faits établis par le pilote libre du VF3240, analyse des trois verrous (reliure, caméra, berceau), architecture logicielle, critères de recette fondés sur FADGI 2023, risques, galop d'essai préalable sur des scanners A4 de récupération, lots et planning du 28 décembre 2026 au 28 juin 2027, budget, licences, décisions à prendre et références.
+- [[Lulilo Sujet de stage]] — Sujet de stage de six mois proposé par Logikascium à un élève-ingénieur de JUNIA HEI : concevoir, construire et qualifier le prototype d'un scanner libre de livres grand format (jusqu'à l'A3 par page) à berceau en V motorisé, associant deux barrettes CIS récupérées sur des scanners Viisan VF3240 et une caméra pour la zone de reliure. Missions par lots, livrables, critères de réussite mesurables, planning sur six mois du 28 décembre 2026 au 28 juin 2027, avec un galop d'essai sur des scanners A4 de récupération, conditions et profil.
